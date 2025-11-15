@@ -1,0 +1,5 @@
+{
+  "name": "Nyelvi Villámkártyák",
+  "description": "Egy nyelvtanulást segítő villámkártya alkalmazás, amely feleletválasztós és párosítós módszereket használ a szókincs és a mondatszerkezetek gyakorlására a Gemini API segítségével.",
+  "requestFramePermissions": []
+}
