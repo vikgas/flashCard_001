@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A nevem Viktor.",
+      "options": ["Nomen meum Viktor est.", "Quis es te?", "Ubi habitas?"],
+      "correctAnswer": "Nomen meum Viktor est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Én", "target": "Ego" },
+        { "known": "Te", "target": "Tu" },
+        { "known": "Mi", "target": "Nos" },
+        { "known": "Ti", "target": "Vos" },
+        { "known": "Név", "target": "Nomen" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hány éves vagy?",
+      "options": ["Quot annos natus es?", "Quomodo vales?", "Unde venis?"],
+      "correctAnswer": "Quot annos natus es?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Vagyok", "target": "Sum" },
+        { "known": "Vagy", "target": "Es" },
+        { "known": "Van", "target": "Est" },
+        { "known": "Vagyunk", "target": "Sumus" },
+        { "known": "Vannak", "target": "Sunt" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Húsz éves vagyok.",
+      "options": ["Viginti annos natus sum.", "Decem annos natus sum.", "Puer bonus sum."],
+      "correctAnswer": "Viginti annos natus sum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Egy", "target": "Unus" },
+        { "known": "Kettő", "target": "Duo" },
+        { "known": "Három", "target": "Tres" },
+        { "known": "Négy", "target": "Quattuor" },
+        { "known": "Öt", "target": "Quinque" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Rómában lakom.",
+      "options": ["Romae habito.", "In silva curro.", "Ad forum eo."],
+      "correctAnswer": "Romae habito."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Hat", "target": "Sex" },
+        { "known": "Hét", "target": "Septem" },
+        { "known": "Nyolc", "target": "Octo" },
+        { "known": "Kilenc", "target": "Novem" },
+        { "known": "Tíz", "target": "Decem" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Magyarországról jövök.",
+      "options": ["Ex Hungaria venio.", "In Italia sum.", "Germaniam video."],
+      "correctAnswer": "Ex Hungaria venio."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Húsz", "target": "Viginti" },
+        { "known": "Száz", "target": "Centum" },
+        { "known": "Ezer", "target": "Mille" },
+        { "known": "Év", "target": "Annus" },
+        { "known": "Élet", "target": "Vita" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Diák vagyok.",
+      "options": ["Discipulus sum.", "Magister vagyok.", "Agricola laborat."],
+      "correctAnswer": "Discipulus sum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Tanuló", "target": "Discipulus" },
+        { "known": "Tanár", "target": "Magister" },
+        { "known": "Orvos", "target": "Medicus" },
+        { "known": "Katona", "target": "Miles" },
+        { "known": "Művész", "target": "Artifex" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretem a latin nyelvet.",
+      "options": ["Linguam Latinam amo.", "Librum lego.", "In via ambulo."],
+      "correctAnswer": "Linguam Latinam amo."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Szeret", "target": "Amat" },
+        { "known": "Lakik", "target": "Habitat" },
+        { "known": "Jön", "target": "Venit" },
+        { "known": "Mond", "target": "Dicit" },
+        { "known": "Lát", "target": "Videt" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Ki vagy te?",
+      "options": ["Quis es tu?", "Quid est hoc?", "Cur rides?"],
+      "correctAnswer": "Quis es tu?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Fiú", "target": "Puer" },
+        { "known": "Lány", "target": "Puella" },
+        { "known": "Férfi", "target": "Vir" },
+        { "known": "Nő", "target": "Femina" },
+        { "known": "Gyermek", "target": "Infans" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Boldog vagyok.",
+      "options": ["Laetus sum.", "Tristis sum.", "Fessus sum."],
+      "correctAnswer": "Laetus sum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Boldog", "target": "Laetus" },
+        { "known": "Szomorú", "target": "Tristis" },
+        { "known": "Fáradt", "target": "Fessus" },
+        { "known": "Okos", "target": "Sapiens" },
+        { "known": "Bátor", "target": "Fortis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol laksz?",
+      "options": ["Ubi habitas?", "Quo vadis?", "Quid facis?"],
+      "correctAnswer": "Ubi habitas?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Város", "target": "Urbs" },
+        { "known": "Falu", "target": "Vicus" },
+        { "known": "Ház", "target": "Domus" },
+        { "known": "Kert", "target": "Hortus" },
+        { "known": "Mező", "target": "Campus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Tanulok.",
+      "options": ["Disco.", "Doceo.", "Dormio."],
+      "correctAnswer": "Disco."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Üdv", "target": "Salve" },
+        { "known": "Isten veled", "target": "Vale" },
+        { "known": "Igen", "target": "Ita" },
+        { "known": "Nem", "target": "Non" },
+        { "known": "Köszönöm", "target": "Gratias" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Örülök, hogy találkoztunk.",
+      "options": ["Gaudeo te videre.", "Ubi est forum?", "Nomen est mihi."],
+      "correctAnswer": "Gaudeo te videre."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Barát", "target": "Amicus" },
+        { "known": "Család", "target": "Familia" },
+        { "known": "Apa", "target": "Pater" },
+        { "known": "Anya", "target": "Mater" },
+        { "known": "Testvér", "target": "Frater" }
+      ]
+    }
+  }
+]

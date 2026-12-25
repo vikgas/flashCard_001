@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Reggelit eszem.",
+      "options": [
+        "Ientaculum consumo.",
+        "Cenam consumo.",
+        "Prandium consumo."
+      ],
+      "correctAnswer": "Ientaculum consumo."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kenyér", "target": "panis" },
+        { "known": "tej", "target": "lac" },
+        { "known": "tojás", "target": "ovum" },
+        { "known": "méz", "target": "mel" },
+        { "known": "víz", "target": "aqua" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Iszom a tejet.",
+      "options": [
+        "Bibo lac.",
+        "Bibo aquam.",
+        "Bibo vinum."
+      ],
+      "correctAnswer": "Bibo lac."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "eszik", "target": "edit" },
+        { "known": "iszik", "target": "bibit" },
+        { "known": "ül", "target": "sedet" },
+        { "known": "készít", "target": "parat" },
+        { "known": "ébred", "target": "expergiscitur" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A kenyér friss.",
+      "options": [
+        "Panis recens est.",
+        "Panis vetus est.",
+        "Panis durus est."
+      ],
+      "correctAnswer": "Panis recens est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "meleg", "target": "calidus" },
+        { "known": "hideg", "target": "frigidus" },
+        { "known": "édes", "target": "dulcis" },
+        { "known": "friss", "target": "recens" },
+        { "known": "jó", "target": "bonus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Kérsz mézet?",
+      "options": [
+        "Visne mel?",
+        "Visne aquam?",
+        "Visne panem?"
+      ],
+      "correctAnswer": "Visne mel?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "asztal", "target": "mensa" },
+        { "known": "szék", "target": "sella" },
+        { "known": "tányér", "target": "patina" },
+        { "known": "csésze", "target": "poculum" },
+        { "known": "kanál", "target": "cochlear" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A nap felkel.",
+      "options": [
+        "Sol oritur.",
+        "Luna lucet.",
+        "Nox venit."
+      ],
+      "correctAnswer": "Sol oritur."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "reggel", "target": "mane" },
+        { "known": "korán", "target": "mature" },
+        { "known": "ház", "target": "domus" },
+        { "known": "konyha", "target": "culina" },
+        { "known": "étkezés", "target": "cibus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az asztalnál ülünk.",
+      "options": [
+        "Ad mensam sedemus.",
+        "In horto ambulamus.",
+        "In via currimus."
+      ],
+      "correctAnswer": "Ad mensam sedemus."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Köszönöm a reggelit.",
+      "options": [
+        "Gratias pro ientaculo.",
+        "Gratias pro aqua.",
+        "Gratias pro pane."
+      ],
+      "correctAnswer": "Gratias pro ientaculo."
+    }
+  }
+]

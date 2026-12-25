@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katona harcol.",
+      "options": [
+        "Miles pugnat.",
+        "Nauta navigat.",
+        "Agricola laborat."
+      ],
+      "correctAnswer": "Miles pugnat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "háború", "target": "bellum" },
+        { "known": "béke", "target": "pax" },
+        { "known": "katona", "target": "miles" },
+        { "known": "ellenség", "target": "hostis" },
+        { "known": "vezér", "target": "dux" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a kard?",
+      "options": [
+        "Ubi est gladius?",
+        "Quid est scutum?",
+        "Quis est miles?"
+      ],
+      "correctAnswer": "Ubi est gladius?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kard", "target": "gladius" },
+        { "known": "pajzs", "target": "scutum" },
+        { "known": "sisak", "target": "galea" },
+        { "known": "tábor", "target": "castra" },
+        { "known": "sereg", "target": "exercitus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Megnyerjük a háborút.",
+      "options": [
+        "Vincimus bellum.",
+        "Amittimus pacem.",
+        "Fugimus e castris."
+      ],
+      "correctAnswer": "Vincimus bellum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "harcol", "target": "pugnat" },
+        { "known": "győz", "target": "vincit" },
+        { "known": "véd", "target": "defendit" },
+        { "known": "támad", "target": "oppugnat" },
+        { "known": "menekül", "target": "fugit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Jön az ellenség.",
+      "options": [
+        "Hostis venit.",
+        "Amicus discedit.",
+        "Dux dormit."
+      ],
+      "correctAnswer": "Hostis venit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "bátor", "target": "fortis" },
+        { "known": "erős", "target": "validus" },
+        { "known": "veszélyes", "target": "periculosus" },
+        { "known": "biztonságos", "target": "tutus" },
+        { "known": "gyors", "target": "celer" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A béke jó.",
+      "options": [
+        "Pax bona est.",
+        "Bellum malum est.",
+        "Vita longa est."
+      ],
+      "correctAnswer": "Pax bona est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "győzelem", "target": "victoria" },
+        { "known": "veszély", "target": "periculum" },
+        { "known": "fegyver", "target": "arma" },
+        { "known": "nyíl", "target": "sagitta" },
+        { "known": "íj", "target": "arcus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katonák a táborban vannak.",
+      "options": [
+        "Milites in castris sunt.",
+        "Pueri in schola sunt.",
+        "Nautae in navi sunt."
+      ],
+      "correctAnswer": "Milites in castris sunt."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Van egy kardom.",
+      "options": [
+        "Habeo gladium.",
+        "Video hostem.",
+        "Timeo bellum."
+      ],
+      "correctAnswer": "Habeo gladium."
+    }
+  }
+]

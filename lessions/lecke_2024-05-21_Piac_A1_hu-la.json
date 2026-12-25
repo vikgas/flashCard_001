@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Veszek ételt.",
+      "options": [
+        "Emo cibum.",
+        "Vendo aquam.",
+        "Bibo vinum."
+      ],
+      "correctAnswer": "Emo cibum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "piac", "target": "mercatus" },
+        { "known": "pénz", "target": "pecunia" },
+        { "known": "ár", "target": "pretium" },
+        { "known": "kereskedő", "target": "mercator" },
+        { "known": "vevő", "target": "emptor" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Mennyibe kerül?",
+      "options": [
+        "Quanti constat?",
+        "Ubi est?",
+        "Quis est?"
+      ],
+      "correctAnswer": "Quanti constat?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kenyér", "target": "panis" },
+        { "known": "bor", "target": "vinum" },
+        { "known": "gyümölcs", "target": "fructus" },
+        { "known": "zöldség", "target": "holus" },
+        { "known": "hús", "target": "caro" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A kereskedő árul.",
+      "options": [
+        "Mercator vendit.",
+        "Emptor emit.",
+        "Agricola arat."
+      ],
+      "correctAnswer": "Mercator vendit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "vesz", "target": "emit" },
+        { "known": "elad", "target": "vendit" },
+        { "known": "fizet", "target": "solvit" },
+        { "known": "számol", "target": "numerat" },
+        { "known": "cipel", "target": "portat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Van pénzem.",
+      "options": [
+        "Habeo pecuniam.",
+        "Non habeo domum.",
+        "Video amicum."
+      ],
+      "correctAnswer": "Habeo pecuniam."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "olcsó", "target": "vilis" },
+        { "known": "drága", "target": "carus" },
+        { "known": "sok", "target": "multus" },
+        { "known": "kevés", "target": "paucus" },
+        { "known": "jó", "target": "bonus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Ez a bor drága.",
+      "options": [
+        "Hoc vinum carum est.",
+        "Hic panis vilis est.",
+        "Haec aqua frigida est."
+      ],
+      "correctAnswer": "Hoc vinum carum est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kosár", "target": "corbis" },
+        { "known": "érme", "target": "nummus" },
+        { "known": "tojás", "target": "ovum" },
+        { "known": "sajt", "target": "caseus" },
+        { "known": "olaj", "target": "oleum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretem a piacot.",
+      "options": [
+        "Amo mercatum.",
+        "Timeo bellum.",
+        "Laudo scholam."
+      ],
+      "correctAnswer": "Amo mercatum."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a piac?",
+      "options": [
+        "Ubi est mercatus?",
+        "Quo vadis?",
+        "Unde venis?"
+      ],
+      "correctAnswer": "Ubi est mercatus?"
+    }
+  }
+]

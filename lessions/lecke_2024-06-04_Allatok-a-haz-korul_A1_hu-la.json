@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A kutya a kertben ugat.",
+      "options": ["Canis in horto latrat.", "Feles in mensa dormit.", "Equus in via currit."],
+      "correctAnswer": "Canis in horto latrat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kutya", "target": "canis" },
+        { "known": "macska", "target": "feles" },
+        { "known": "ló", "target": "equus" },
+        { "known": "tehén", "target": "vacca" },
+        { "known": "madár", "target": "avis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A macska alszik.",
+      "options": ["Feles dormit.", "Canis currit.", "Avis volat."],
+      "correctAnswer": "Feles dormit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "egér", "target": "mus" },
+        { "known": "juh", "target": "ovis" },
+        { "known": "tyúk", "target": "gallina" },
+        { "known": "disznó", "target": "porcus" },
+        { "known": "szamár", "target": "asinus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A ló gyorsan fut.",
+      "options": ["Equus celeriter currit.", "Vacca lente ambulat.", "Canis ferociter latrat."],
+      "correctAnswer": "Equus celeriter currit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ugat", "target": "latrat" },
+        { "known": "alszik", "target": "dormit" },
+        { "known": "fut", "target": "currit" },
+        { "known": "eszik", "target": "edit" },
+        { "known": "iszik", "target": "bibit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A tehén füvet eszik.",
+      "options": ["Vacca herbam edit.", "Canis carnem edit.", "Feles lac bibit."],
+      "correctAnswer": "Vacca herbam edit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "nagy", "target": "magnus" },
+        { "known": "kicsi", "target": "parvus" },
+        { "known": "fekete", "target": "niger" },
+        { "known": "fehér", "target": "albus" },
+        { "known": "gyors", "target": "celer" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A madár az égen repül.",
+      "options": ["Avis in caelo volat.", "Piscis in aqua natat.", "Mus in terra latet."],
+      "correctAnswer": "Avis in caelo volat."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a macska?",
+      "options": ["Ubi est feles?", "Quis est canis?", "Cur volat avis?"],
+      "correctAnswer": "Ubi est feles?"
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A tyúk tojást ad.",
+      "options": ["Gallina ovum dat.", "Vacca lac dat.", "Ovis lanam dat."],
+      "correctAnswer": "Gallina ovum dat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ház", "target": "domus" },
+        { "known": "kert", "target": "hortus" },
+        { "known": "mező", "target": "ager" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "étel", "target": "cibus" }
+      ]
+    }
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A gyerekek az utcán játszanak.",
+      "options": ["Pueri in via ludunt.", "Mater in culina est.", "Canis in horto dormit."],
+      "correctAnswer": "Pueri in via ludunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fiú", "target": "puer" },
+        { "known": "lány", "target": "puella" },
+        { "known": "labda", "target": "pila" },
+        { "known": "utca", "target": "via" },
+        { "known": "játék", "target": "ludus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A kislány gyorsan fut.",
+      "options": ["Puella celeriter currit.", "Puer lente ambulat.", "Infans in cuna flet."],
+      "correctAnswer": "Puella celeriter currit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szalad", "target": "currit" },
+        { "known": "megáll", "target": "consistit" },
+        { "known": "lát", "target": "videt" },
+        { "known": "hall", "target": "audit" },
+        { "known": "kiabál", "target": "clamat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Van egy piros labdám.",
+      "options": ["Pila rubra mihi est.", "Liber novus tibi est.", "Aqua frigida nobis est."],
+      "correctAnswer": "Pila rubra mihi est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "piros", "target": "ruber" },
+        { "known": "kék", "target": "caeruleus" },
+        { "known": "zöld", "target": "viridis" },
+        { "known": "sárga", "target": "flavus" },
+        { "known": "fehér", "target": "albus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol vannak a gyerekek?",
+      "options": ["Ubi sunt pueri?", "Quis est hic puer?", "Cur rident puellae?"],
+      "correctAnswer": "Ubi sunt pueri?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "itt", "target": "hic" },
+        { "known": "ott", "target": "illic" },
+        { "known": "közel", "target": "prope" },
+        { "known": "távol", "target": "procul" },
+        { "known": "szemben", "target": "adversus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A fiú a nagy fát nézi.",
+      "options": ["Puer arborem magnam spectat.", "Puella florem parvum videt.", "Mater avem audit."],
+      "correctAnswer": "Puer arborem magnam spectat."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A gyerekek nevetnek.",
+      "options": ["Pueri rident.", "Pueri flent.", "Pueri dormiunt."],
+      "correctAnswer": "Pueri rident."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Vigyázz a kocsira!",
+      "options": ["Cave carrum!", "Aperi portam!", "Veni huc!"],
+      "correctAnswer": "Cave carrum!"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kocsi", "target": "carrus" },
+        { "known": "út", "target": "iter" },
+        { "known": "kapu", "target": "porta" },
+        { "known": "fal", "target": "murus" },
+        { "known": "ablak", "target": "fenestra" }
+      ]
+    }
+  }
+]

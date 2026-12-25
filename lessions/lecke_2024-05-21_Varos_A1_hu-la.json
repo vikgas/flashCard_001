@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A város régi.",
+      "options": [
+        "Urbs vetus est.",
+        "Domus nova est.",
+        "Via longa est."
+      ],
+      "correctAnswer": "Urbs vetus est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "város", "target": "urbs" },
+        { "known": "polgár", "target": "civis" },
+        { "known": "fal", "target": "murus" },
+        { "known": "kapu", "target": "porta" },
+        { "known": "torony", "target": "turris" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Én vagyok a polgár.",
+      "options": [
+        "Ego sum civis.",
+        "Tu es servus.",
+        "Ille est miles."
+      ],
+      "correctAnswer": "Ego sum civis."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "templom", "target": "templum" },
+        { "known": "színház", "target": "theatrum" },
+        { "known": "amfiteátrum", "target": "amphitheatrum" },
+        { "known": "fürdő", "target": "thermae" },
+        { "known": "vízvezeték", "target": "aquaeductus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Városokat építenek.",
+      "options": [
+        "Urbes aedificant.",
+        "Muros delent.",
+        "Vias muniunt."
+      ],
+      "correctAnswer": "Urbes aedificant."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "épít", "target": "aedificat" },
+        { "known": "lakik", "target": "habitat" },
+        { "known": "uralkodik", "target": "regnat" },
+        { "known": "dolgozik", "target": "laborat" },
+        { "known": "alszik", "target": "dormit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a fórum?",
+      "options": [
+        "Ubi est forum?",
+        "Quo vadis?",
+        "Unde venis?"
+      ],
+      "correctAnswer": "Ubi est forum?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "nagy", "target": "magnus" },
+        { "known": "kicsi", "target": "parvus" },
+        { "known": "zsúfolt", "target": "frequens" },
+        { "known": "üres", "target": "vacuus" },
+        { "known": "gazdag", "target": "dives" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Sok ház van a városban.",
+      "options": [
+        "Multae domus in urbe sunt.",
+        "Pauci homines in via sunt.",
+        "Nulla arbor in horto est."
+      ],
+      "correctAnswer": "Multae domus in urbe sunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "piac", "target": "mercatus" },
+        { "known": "bolt", "target": "taberna" },
+        { "known": "út", "target": "via" },
+        { "known": "szobor", "target": "statua" },
+        { "known": "oszlop", "target": "columna" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Sétálunk a városban.",
+      "options": [
+        "Ambulamus in urbe.",
+        "Sedemus in casa.",
+        "Currimus in campo."
+      ],
+      "correctAnswer": "Ambulamus in urbe."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Látod a falakat?",
+      "options": [
+        "Videsne muros?",
+        "Audisne voces?",
+        "Sentisne ventum?"
+      ],
+      "correctAnswer": "Videsne muros?"
+    }
+  }
+]

@@ -1,0 +1,18 @@
+A leckék generálása az alkalmazásban (services/geminiService.ts) a következő direktívák (utasítások) alapján történik, amelyeket a Gemini AI-nak küldünk el a háttérben:
+
+1.Szerepkör: Az AI-t arra utasítjuk, hogy viselkedjen nyelvtanulási asszisztensként ("You are a language learning assistant").
+
+2.Paraméterek: Minden kérésbe dinamikusan behelyettesítjük:
+Az ismert nyelvet (pl. magyar) és a célnyelvet (pl. latin).
+A nehézségi szintet (pl. "beginner (A1 level)").
+A témát (ha meg van adva), ezzel a szigorú kiegészítéssel: "The sentence must be about the following topic: [Téma]".
+
+3.Feladattípusok szabályai:
+Feleletválasztós kártya:
+Kérés: Generáljon egy mondatot, majd adjon hozzá egy helyes és két hihető, de helytelen fordítást.
+Utasítás: "The options must be shuffled" (A válaszlehetőségeket keverje össze, hogy ne mindig az első legyen a jó).
+Párosítós feladat:
+Kérés: Generáljon 5 egyedi párt (szavakat vagy egyszerű mondatokat) a megadott nyelveken és témában.
+
+4. Technikai formátum:
+Szigorú JSON sémát (responseSchema) kényszerítünk az AI-ra. Ez garantálja, hogy a válasz mindig tartalmazza a program számára szükséges mezőket (pl. question, options, correctAnswer), és soha ne térjen el a formátumtól.

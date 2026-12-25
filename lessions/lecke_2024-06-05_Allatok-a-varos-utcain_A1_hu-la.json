@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A macska az utcán szalad.",
+      "options": ["Feles in via currit.", "Canis in horto latrat.", "Avis in caelo volat."],
+      "correctAnswer": "Feles in via currit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kutya", "target": "canis" },
+        { "known": "macska", "target": "feles" },
+        { "known": "galamb", "target": "columba" },
+        { "known": "egér", "target": "mus" },
+        { "known": "ló", "target": "equus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A galamb a tér felett repül.",
+      "options": ["Columba supra forum volat.", "Puer in via ludit.", "Nauta in mari navigat."],
+      "correctAnswer": "Columba supra forum volat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szalad", "target": "currit" },
+        { "known": "repül", "target": "volat" },
+        { "known": "ül", "target": "sedet" },
+        { "known": "lát", "target": "videt" },
+        { "known": "ugat", "target": "latrat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A kutya megugatja a kocsit.",
+      "options": ["Canis carrum latrat.", "Feles murem videt.", "Puer pilam iacit."],
+      "correctAnswer": "Canis carrum latrat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "utca", "target": "via" },
+        { "known": "tér", "target": "forum" },
+        { "known": "ablak", "target": "fenestra" },
+        { "known": "kapu", "target": "porta" },
+        { "known": "út", "target": "iter" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Egy kis egér van a házban.",
+      "options": ["Mus parvus in domo est.", "Leo magnus in arena est.", "Equus celer in via est."],
+      "correctAnswer": "Mus parvus in domo est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "nagy", "target": "magnus" },
+        { "known": "kicsi", "target": "parvus" },
+        { "known": "gyors", "target": "celer" },
+        { "known": "lassú", "target": "lentus" },
+        { "known": "fekete", "target": "niger" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A lovak húzzák a kocsit.",
+      "options": ["Equi carrum trahunt.", "Canes in via pugnant.", "Aves in tecto sedent."],
+      "correctAnswer": "Equi carrum trahunt."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A macska a falon ül.",
+      "options": ["Feles in muro sedet.", "Canis sub mensa dormit.", "Mus in muro latet."],
+      "correctAnswer": "Feles in muro sedet."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Nézd a fekete kutyát!",
+      "options": ["Specta canem nigrum!", "Audi vocem magnam!", "Aperi portam novam!"],
+      "correctAnswer": "Specta canem nigrum!"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ember", "target": "homo" },
+        { "known": "kerék", "target": "rota" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "kenyér", "target": "panis" },
+        { "known": "nap", "target": "sol" }
+      ]
+    }
+  }
+]

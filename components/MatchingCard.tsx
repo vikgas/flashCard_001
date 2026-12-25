@@ -6,123 +6,164 @@ interface MatchingCardProps {
   onComplete: (isCorrect: boolean) => void;
 }
 
-const shuffleArray = <T,>(array: T[]): T[] => {
-  return [...array].sort(() => Math.random() - 0.5);
-};
-
 const MatchingCard: React.FC<MatchingCardProps> = ({ setData, onComplete }) => {
-  const [selectedKnownIndex, setSelectedKnownIndex] = useState<number | null>(null);
-  const [matches, setMatches] = useState<Record<number, number>>({});
-  const [results, setResults] = useState<Record<number, boolean>>({});
-  const [isCorrect, setIsCorrect] = useState<boolean>(false);
-  const [isChecked, setIsChecked] = useState(false);
+  const [selectedLeft, setSelectedLeft] = useState<number | null>(null);
+  const [matches, setMatches] = useState<Map<number, number>>(new Map());
+  const [wrongAttempts, setWrongAttempts] = useState<Set<number>>(new Set());
+  const [completed, setCompleted] = useState(false);
+  const [checking, setChecking] = useState(false);
 
-  const shuffledTargets = useMemo(() => {
-    return shuffleArray(setData.map(p => p.target));
+  // Fisher-Yates shuffle a jobb oldali elemekhez
+  const rightSideItems = useMemo(() => {
+    const items = [...setData].map((item, index) => ({ ...item, originalIndex: index }));
+    for (let i = items.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [items[i], items[j]] = [items[j], items[i]];
+    }
+    return items;
   }, [setData]);
 
   useEffect(() => {
-    setSelectedKnownIndex(null);
-    setMatches({});
-    setResults({});
-    setIsChecked(false);
-    setIsCorrect(false);
+    setMatches(new Map());
+    setSelectedLeft(null);
+    setCompleted(false);
+    setChecking(false);
+    setWrongAttempts(new Set());
   }, [setData]);
 
-  const handleKnownClick = (index: number) => {
-    if(isChecked) return;
-    if (Object.keys(matches).map(Number).includes(index)) return;
-    setSelectedKnownIndex(index);
+  const handleLeftClick = (index: number) => {
+    if (completed || matches.has(index)) return;
+    setSelectedLeft(index);
   };
 
-  const handleTargetClick = (index: number) => {
-    if(isChecked) return;
-    if (selectedKnownIndex === null || Object.values(matches).includes(index)) return;
-    setMatches(prev => ({ ...prev, [selectedKnownIndex]: index }));
-    setSelectedKnownIndex(null);
+  const handleRightClick = (rightIndex: number) => {
+    if (completed || selectedLeft === null) return;
+    
+    // Check if this right item is already matched
+    const isAlreadyMatched = Array.from(matches.values()).includes(rightIndex);
+    if(isAlreadyMatched) return;
+
+    setMatches(prev => {
+        const newMap = new Map(prev);
+        newMap.set(selectedLeft, rightIndex);
+        return newMap;
+    });
+    setSelectedLeft(null);
   };
 
-  const checkAnswers = () => {
-    const newResults: Record<number, boolean> = {};
+  const undoMatch = (leftIndex: number) => {
+      if(completed) return;
+      setMatches(prev => {
+          const newMap = new Map(prev);
+          newMap.delete(leftIndex);
+          return newMap;
+      });
+  }
+
+  const handleCheck = () => {
+    setChecking(true);
     let allCorrect = true;
-    for (const knownIdxStr in matches) {
-      const knownIdx = parseInt(knownIdxStr, 10);
-      const targetIdx = matches[knownIdx];
-      const correct = setData[knownIdx].target === shuffledTargets[targetIdx];
-      newResults[knownIdx] = correct;
-      if (!correct) allCorrect = false;
-    }
-    setResults(newResults);
-    setIsCorrect(allCorrect);
-    setIsChecked(true);
-  };
-  
-  const getSentenceClass = (type: 'known' | 'target', index: number) => {
-    let baseClass = 'p-3 border rounded-lg cursor-pointer transition-all duration-200';
-    if(isChecked){
-      baseClass += ' cursor-default';
-      if(type === 'known'){
-        const isCorrect = results[index];
-        if(isCorrect === true) return `${baseClass} bg-green-100 dark:bg-green-900/50 border-green-400 dark:border-green-600`;
-        if(isCorrect === false) return `${baseClass} bg-red-100 dark:bg-red-900/50 border-red-400 dark:border-red-600`;
-      } else {
-         const isMatched = Object.values(matches).includes(index);
-         if(isMatched) return `${baseClass} bg-slate-200 dark:bg-slate-700 border-slate-400 dark:border-slate-500`;
-         return `${baseClass} bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-700 opacity-60`;
-      }
-    }
+    const wrongs = new Set<number>();
+    
+    matches.forEach((rightIndex, leftIndex) => {
+        const leftItem = setData[leftIndex];
+        const rightItem = rightSideItems[rightIndex];
+        
+        if (leftItem.target !== rightItem.target) {
+            allCorrect = false;
+            wrongs.add(leftIndex);
+        }
+    });
 
-    if (type === 'known') {
-      if(Object.keys(matches).map(Number).includes(index)) return `${baseClass} bg-sky-200 dark:bg-sky-800/50 border-sky-400 dark:border-sky-500 cursor-default`;
-      if(selectedKnownIndex === index) return `${baseClass} ring-2 ring-sky-500 bg-white dark:bg-slate-700`;
-    }
+    setWrongAttempts(wrongs);
     
-    if (type === 'target') {
-      if(Object.values(matches).includes(index)) return `${baseClass} bg-slate-300 dark:bg-slate-600 border-slate-400 dark:border-slate-500 cursor-default opacity-50`;
-      if(selectedKnownIndex !== null) return `${baseClass} hover:bg-sky-100 dark:hover:bg-sky-900`;
+    if (allCorrect && matches.size === setData.length) {
+        setCompleted(true);
+    } else {
+        // Allow retry after short delay visually or just show errors
+        setTimeout(() => {
+            setChecking(false);
+        }, 1500); 
     }
-    
-    return `${baseClass} bg-white dark:bg-slate-700 border-slate-300 dark:border-slate-600 hover:bg-slate-50 dark:hover:bg-slate-600/50`;
   };
 
-  const allMatched = Object.keys(matches).length === setData.length;
+  const getLeftStyle = (index: number) => {
+    const isMatched = matches.has(index);
+    const isSelected = selectedLeft === index;
+    const isWrong = checking && wrongAttempts.has(index);
+    const isCorrect = checking && isMatched && !wrongAttempts.has(index);
+
+    let style = "p-4 rounded-xl border-2 cursor-pointer transition-all duration-200 font-medium ";
+    
+    if (isCorrect) return style + "bg-emerald-100 border-emerald-500 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-600";
+    if (isWrong) return style + "bg-rose-100 border-rose-500 text-rose-800 dark:bg-rose-900/30 dark:text-rose-300 dark:border-rose-600";
+    if (isSelected) return style + "bg-indigo-100 border-indigo-500 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-200 shadow-md transform scale-105";
+    if (isMatched) return style + "bg-slate-100 border-indigo-200 text-slate-600 dark:bg-slate-700 dark:border-slate-600 dark:text-slate-400";
+    
+    return style + "bg-white border-slate-200 hover:border-indigo-400 hover:shadow-md dark:bg-slate-800 dark:border-slate-600 dark:text-slate-200";
+  };
+
+  const getRightStyle = (index: number) => {
+    // Find which left index points to this right index
+    let leftIndex = -1;
+    matches.forEach((v, k) => { if(v === index) leftIndex = k; });
+    const isMatched = leftIndex !== -1;
+    const isWrong = checking && isMatched && wrongAttempts.has(leftIndex);
+    const isCorrect = checking && isMatched && !wrongAttempts.has(leftIndex);
+
+    let style = "p-4 rounded-xl border-2 cursor-pointer transition-all duration-200 font-medium ";
+
+    if (isCorrect) return style + "bg-emerald-100 border-emerald-500 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-600";
+    if (isWrong) return style + "bg-rose-100 border-rose-500 text-rose-800 dark:bg-rose-900/30 dark:text-rose-300 dark:border-rose-600";
+    if (isMatched) return style + "bg-indigo-50 border-indigo-300 text-indigo-900 dark:bg-indigo-900/20 dark:border-indigo-500 dark:text-indigo-200";
+    
+    if (selectedLeft !== null) return style + "bg-white border-slate-200 border-dashed hover:border-indigo-400 hover:bg-indigo-50 dark:bg-slate-800 dark:border-slate-600 dark:hover:bg-slate-700 animate-pulse";
+    
+    return style + "bg-white border-slate-200 dark:bg-slate-800 dark:border-slate-600 dark:text-slate-200 opacity-80";
+  };
 
   return (
-    <div className="w-full p-6 bg-white dark:bg-slate-800 rounded-2xl shadow-lg">
-       <p className="text-center text-slate-600 dark:text-slate-400 mb-4">Párosítsd a mondatokat a helyes fordításukkal!</p>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
+    <div className="w-full max-w-4xl mx-auto space-y-6">
+       <div className="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 text-center">
+            <h3 className="text-lg font-bold text-slate-800 dark:text-slate-100">Párosítsd a kifejezéseket!</h3>
+            <p className="text-slate-500 dark:text-slate-400 text-sm">Válassz egyet balról, majd a párját jobbról.</p>
+       </div>
+
+      <div className="grid grid-cols-2 gap-4 md:gap-8">
         <div className="space-y-3">
           {setData.map((pair, index) => (
-            <div key={index} onClick={() => handleKnownClick(index)} className={getSentenceClass('known', index)}>
+            <div key={index} onClick={() => matches.has(index) ? undoMatch(index) : handleLeftClick(index)} className={getLeftStyle(index)}>
               {pair.known}
             </div>
           ))}
         </div>
         <div className="space-y-3">
-          {shuffledTargets.map((target, index) => (
-            <div key={index} onClick={() => handleTargetClick(index)} className={getSentenceClass('target', index)}>
-              {target}
+          {rightSideItems.map((item, index) => (
+            <div key={index} onClick={() => handleRightClick(index)} className={getRightStyle(index)}>
+              {item.target}
             </div>
           ))}
         </div>
       </div>
-      <div className="mt-8 text-center">
-        {isChecked ? (
-          <button
-            onClick={() => onComplete(isCorrect)}
-            className="px-8 py-3 bg-sky-600 text-white font-bold rounded-lg hover:bg-sky-700 transition-colors shadow-md"
-          >
-            Tovább
-          </button>
-        ) : (
-          <button
-            onClick={checkAnswers}
-            disabled={!allMatched}
-            className="px-8 py-3 bg-green-600 text-white font-bold rounded-lg hover:bg-green-700 transition-colors shadow-md disabled:bg-slate-400 dark:disabled:bg-slate-600 disabled:cursor-not-allowed"
-          >
-            Válaszok ellenőrzése
-          </button>
-        )}
+
+      <div className="flex justify-center pt-4">
+          {!completed ? (
+              <button 
+                onClick={handleCheck}
+                disabled={matches.size !== setData.length || checking}
+                className="px-8 py-3 bg-indigo-600 text-white font-bold rounded-xl shadow-lg hover:bg-indigo-700 active:scale-95 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+              >
+                  {checking ? 'Ellenőrzés...' : 'Válaszok ellenőrzése'}
+              </button>
+          ) : (
+             <button 
+                onClick={() => onComplete(true)}
+                className="px-8 py-3 bg-emerald-500 text-white font-bold rounded-xl shadow-lg hover:bg-emerald-600 active:scale-95 transition-all flex items-center gap-2"
+              >
+                  <span>Tovább</span>
+                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+              </button>
+          )}
       </div>
     </div>
   );

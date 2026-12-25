@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A polgár korán reggel ébred.",
+      "options": ["Civis mane mature expergiscitur.", "Servus nocte laborat.", "Puer in horto ludit."],
+      "correctAnswer": "Civis mane mature expergiscitur."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "polgár", "target": "civis" },
+        { "known": "reggel", "target": "mane" },
+        { "known": "felkel", "target": "surgit" },
+        { "known": "mosakszik", "target": "lavat" },
+        { "known": "öltözik", "target": "induit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A polgár felveszi a tógáját.",
+      "options": ["Civis togam suam induit.", "Ancilla cenam parat.", "Miles gladium capit."],
+      "correctAnswer": "Civis togam suam induit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ruha", "target": "vestis" },
+        { "known": "tóga", "target": "toga" },
+        { "known": "saru", "target": "solea" },
+        { "known": "gyűrű", "target": "anulus" },
+        { "known": "szíj", "target": "cingulum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A rabszolga vizet hoz az úrnak.",
+      "options": ["Servus aquam domino portat.", "Dominus vinum bibit.", "Magister librum legit."],
+      "correctAnswer": "Servus aquam domino portat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "úr", "target": "dominus" },
+        { "known": "szolga", "target": "servus" },
+        { "known": "parancsol", "target": "iubet" },
+        { "known": "szót fogad", "target": "paret" },
+        { "known": "segít", "target": "adiuvat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A polgár a fórumra megy.",
+      "options": ["Civis ad forumit.", "Nauta ad mare navigat.", "Agricola in agro est."],
+      "correctAnswer": "Civis ad forumit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "főtér", "target": "forum" },
+        { "known": "város", "target": "urbs" },
+        { "known": "tömeg", "target": "turba" },
+        { "known": "zaj", "target": "clamor" },
+        { "known": "templom", "target": "templum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Sok ember van az utcán.",
+      "options": ["Multi homines in via sunt.", "Pauci pueri in schola sunt.", "Nulla feles in domo est."],
+      "correctAnswer": "Multi homines in via sunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "sok", "target": "multus" },
+        { "known": "kevés", "target": "paucus" },
+        { "known": "minden", "target": "omnis" },
+        { "known": "nagy", "target": "magnus" },
+        { "known": "kicsi", "target": "parvus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A polgár üzletet köt a piacon.",
+      "options": ["Civis negotium in mercato agit.", "Medicus aegrotum curat.", "Puer pilam iacit."],
+      "correctAnswer": "Civis negotium in mercato agit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "üzlet", "target": "negotium" },
+        { "known": "pénz", "target": "pecunia" },
+        { "known": "vásárol", "target": "emit" },
+        { "known": "elad", "target": "vendit" },
+        { "known": "ár", "target": "pretium" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Délután a polgár a fürdőbe megy.",
+      "options": ["Post meridiem civis ad thermas it.", "Mane puer studet.", "Vesperi familia cenat."],
+      "correctAnswer": "Post meridiem civis ad thermas it."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fürdő", "target": "thermae" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "meleg", "target": "calidus" },
+        { "known": "hideg", "target": "frigidus" },
+        { "known": "úszik", "target": "natat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A barátok a fürdőben beszélgetnek.",
+      "options": ["Amici in thermis colloquantur.", "Milites in castris pugnant.", "Aves in caelo volant."],
+      "correctAnswer": "Amici in thermis colloquantur."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "beszélget", "target": "colloquitur" },
+        { "known": "nevet", "target": "ridet" },
+        { "known": "hallgat", "target": "audit" },
+        { "known": "lát", "target": "videt" },
+        { "known": "mond", "target": "dicit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Este a polgár hazatér.",
+      "options": ["Vesperi civis domum redit.", "Mane nauta navigat.", "Nocte lupus ululat."],
+      "correctAnswer": "Vesperi civis domum redit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "este", "target": "vesper" },
+        { "known": "ház", "target": "domus" },
+        { "known": "kapu", "target": "porta" },
+        { "known": "asztal", "target": "mensa" },
+        { "known": "vacsora", "target": "cena" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A család az ebédlőben vacsorázik.",
+      "options": ["Familia in triclinio cenat.", "Puer in horto dormit.", "Canis in via currit."],
+      "correctAnswer": "Familia in triclinio cenat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "eszik", "target": "edit" },
+        { "known": "iszik", "target": "bibit" },
+        { "known": "bor", "target": "vinum" },
+        { "known": "kenyér", "target": "panis" },
+        { "known": "hús", "target": "caro" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A polgár bort iszik és pihen.",
+      "options": ["Civis vinum bibit et quiescit.", "Servus laborat et flet.", "Puer ludit et ridet."],
+      "correctAnswer": "Civis vinum bibit et quiescit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "pihen", "target": "quiescit" },
+        { "known": "alszik", "target": "dormit" },
+        { "known": "ágy", "target": "lectus" },
+        { "known": "éjszaka", "target": "nox" },
+        { "known": "lámpa", "target": "lucerna" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Végül a polgár az ágyban alszik.",
+      "options": ["Tandem civis in lecto dormit.", "Mane civis surgit.", "Interim servus portat."],
+      "correctAnswer": "Tandem civis in lecto dormit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "vége", "target": "finis" },
+        { "known": "nap", "target": "dies" },
+        { "known": "idő", "target": "tempus" },
+        { "known": "jó", "target": "bonus" },
+        { "known": "fáradt", "target": "fessus" }
+      ]
+    }
+  }
+]

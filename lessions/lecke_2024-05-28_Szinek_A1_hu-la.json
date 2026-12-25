@@ -1,0 +1,114 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az ég kék.",
+      "options": ["Caelum caeruleum est.", "Caelum rubrum est.", "Terra viridis est."],
+      "correctAnswer": "Caelum caeruleum est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "piros", "target": "ruber" },
+        { "known": "fehér", "target": "albus" },
+        { "known": "fekete", "target": "niger" },
+        { "known": "sárga", "target": "flavus" },
+        { "known": "kék", "target": "caeruleus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A fű zöld.",
+      "options": ["Herba viridis est.", "Flos flavus est.", "Aqua caerulea est."],
+      "correctAnswer": "Herba viridis est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "zöld", "target": "viridis" },
+        { "known": "szürke", "target": "canus" },
+        { "known": "barna", "target": "fuscus" },
+        { "known": "lila", "target": "purpureus" },
+        { "known": "arany", "target": "aureus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Fehér lovat látok.",
+      "options": ["Equum album video.", "Canem nigrum video.", "Cervum ruffum video."],
+      "correctAnswer": "Equum album video."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "rózsaszín", "target": "roseus" },
+        { "known": "ezüst", "target": "argenteus" },
+        { "known": "sötét", "target": "obscurus" },
+        { "known": "világos", "target": "clarus" },
+        { "known": "tarka", "target": "varius" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A rózsa piros.",
+      "options": ["Rosa rubra est.", "Rosa alba est.", "Rosa flava est."],
+      "correctAnswer": "Rosa rubra est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szín", "target": "color" },
+        { "known": "festék", "target": "pigmentum" },
+        { "known": "fény", "target": "lux" },
+        { "known": "árnyék", "target": "umbra" },
+        { "known": "szivárvány", "target": "iris" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Fekete kutya fut.",
+      "options": ["Canis niger currit.", "Feles alba dormit.", "Lupus canus latet."],
+      "correctAnswer": "Canis niger currit."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Sárga a nap.",
+      "options": ["Sol flavus est.", "Luna alba est.", "Stella aurea est."],
+      "correctAnswer": "Sol flavus est."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Milyen színű ez?",
+      "options": ["Qualis color est hoc?", "Ubi est color?", "Quis colorat hoc?"],
+      "correctAnswer": "Qualis color est hoc?"
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A falak fehérek.",
+      "options": ["Muri albi sunt.", "Portae rubrae sunt.", "Fenestrae caeruleae sunt."],
+      "correctAnswer": "Muri albi sunt."
+    }
+  }
+]

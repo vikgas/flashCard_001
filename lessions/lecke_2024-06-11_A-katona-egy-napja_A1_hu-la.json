@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katona reggel felkel.",
+      "options": ["Miles mane surgit.", "Servus nocte laborat.", "Uxor domi est."],
+      "correctAnswer": "Miles mane surgit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "katona", "target": "miles" },
+        { "known": "tábor", "target": "castra" },
+        { "known": "fegyver", "target": "arma" },
+        { "known": "reggel", "target": "mane" },
+        { "known": "felkel", "target": "surgit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Felveszi a nehéz páncélt.",
+      "options": ["Loricam gravem induit.", "Stolam pulchram capit.", "Togam albam videt."],
+      "correctAnswer": "Loricam gravem induit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "páncél", "target": "lorica" },
+        { "known": "sisak", "target": "galea" },
+        { "known": "öv", "target": "cingulum" },
+        { "known": "saru", "target": "caliga" },
+        { "known": "nehéz", "target": "gravis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katona a kardját tisztítja.",
+      "options": ["Miles gladium suum purgat.", "Nauta navem videt.", "Puer pilam iacit."],
+      "correctAnswer": "Miles gladium suum purgat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kard", "target": "gladius" },
+        { "known": "pajzs", "target": "scutum" },
+        { "known": "lándzsa", "target": "hasta" },
+        { "known": "tisztít", "target": "purgat" },
+        { "known": "éles", "target": "acutus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A parancsnok jelt ad.",
+      "options": ["Centurio signum dat.", "Discipulus librum legit.", "Agricola agrum arat."],
+      "correctAnswer": "Centurio signum dat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "százados", "target": "centurio" },
+        { "known": "vezér", "target": "dux" },
+        { "known": "jel", "target": "signum" },
+        { "known": "ad", "target": "dat" },
+        { "known": "hallgat", "target": "audit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katonák sokat menetelnek.",
+      "options": ["Milites multum iter faciunt.", "Pueri in horto ludunt.", "Aves in caelo volant."],
+      "correctAnswer": "Milites multum iter faciunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "út", "target": "iter" },
+        { "known": "menetelés", "target": "profectio" },
+        { "known": "gyors", "target": "celer" },
+        { "known": "fáradt", "target": "fessus" },
+        { "known": "hosszú", "target": "longus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Délben a katonák gyakorolnak.",
+      "options": ["Meridie milites exercent.", "Mane pueri student.", "Nocte omnes dormiunt."],
+      "correctAnswer": "Meridie milites exercent."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "gyakorlat", "target": "exercitium" },
+        { "known": "harcol", "target": "pugnat" },
+        { "known": "szalad", "target": "currit" },
+        { "known": "ugrik", "target": "salit" },
+        { "known": "erős", "target": "validus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katona falat épít.",
+      "options": ["Miles murum aedificat.", "Medicus aegrotum curat.", "Pastor oves ducit."],
+      "correctAnswer": "Miles murum aedificat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fal", "target": "murus" },
+        { "known": "sánc", "target": "vallum" },
+        { "known": "árok", "target": "fossa" },
+        { "known": "épít", "target": "aedificat" },
+        { "known": "ás", "target": "fodit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Este a katona kenyeret eszik.",
+      "options": ["Vesperi miles panem edit.", "Mane servus aquam portat.", "Nocte lupus ululat."],
+      "correctAnswer": "Vesperi miles panem edit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kenyér", "target": "panis" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "gabona", "target": "frumentum" },
+        { "known": "vacsora", "target": "cena" },
+        { "known": "eszik", "target": "edit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katonák a sátorban pihennek.",
+      "options": ["Milites in tabernaculo quiescunt.", "Domini in villa sedent.", "Aves in arbore sunt."],
+      "correctAnswer": "Milites in tabernaculo quiescunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "sátor", "target": "tabernaculum" },
+        { "known": "bőr", "target": "pellis" },
+        { "known": "társ", "target": "contubernalis" },
+        { "known": "pihen", "target": "quiescit" },
+        { "known": "alszik", "target": "dormit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Éjszaka az őr vigyáz.",
+      "options": ["Nocte vigiles custodiunt.", "Mane cives surgunt.", "Meridie sol lucet."],
+      "correctAnswer": "Nocte vigiles custodiunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "őr", "target": "custos" },
+        { "known": "őrség", "target": "vigilia" },
+        { "known": "ellenség", "target": "hostis" },
+        { "known": "veszély", "target": "periculum" },
+        { "known": "fél", "target": "timet" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katona hűséges Rómához.",
+      "options": ["Miles Romae fidus est.", "Nauta mare amat.", "Agricola terram colit."],
+      "correctAnswer": "Miles Romae fidus est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "hűséges", "target": "fidus" },
+        { "known": "bátor", "target": "fortis" },
+        { "known": "fegyelmezett", "target": "disciplinatus" },
+        { "known": "győzelem", "target": "victoria" },
+        { "known": "dicsőség", "target": "gloria" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Végül minden katona elalszik.",
+      "options": ["Tandem omnes milites dormiunt.", "Mane exercitus surgit.", "Postea pugna incipit."],
+      "correctAnswer": "Tandem omnes milites dormiunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "végül", "target": "tandem" },
+        { "known": "minden", "target": "omnes" },
+        { "known": "éjszaka", "target": "nox" },
+        { "known": "hold", "target": "luna" },
+        { "known": "csönd", "target": "silentium" }
+      ]
+    }
+  }
+]

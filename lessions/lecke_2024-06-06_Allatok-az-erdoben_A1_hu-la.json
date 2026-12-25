@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A farkas az erdőben üvölt.",
+      "options": ["Lupus in silva ululat.", "Canis in horto latrat.", "Feles in via currit."],
+      "correctAnswer": "Lupus in silva ululat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "farkas", "target": "lupus" },
+        { "known": "róka", "target": "vulpes" },
+        { "known": "medve", "target": "ursus" },
+        { "known": "szarvas", "target": "cervus" },
+        { "known": "nyúl", "target": "lepus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A róka ravasz.",
+      "options": ["Vulpes callida est.", "Lupus magnus est.", "Lepus timidus est."],
+      "correctAnswer": "Vulpes callida est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "erdő", "target": "silva" },
+        { "known": "fa", "target": "arbor" },
+        { "known": "barlang", "target": "spelunca" },
+        { "known": "hegy", "target": "mons" },
+        { "known": "fű", "target": "herba" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A medve a barlangban alszik.",
+      "options": ["Ursus in spelunca dormit.", "Cervus in campo currit.", "Avis in arbore sedet."],
+      "correctAnswer": "Ursus in spelunca dormit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "üvölt", "target": "ululat" },
+        { "known": "szalad", "target": "currit" },
+        { "known": "alszik", "target": "dormit" },
+        { "known": "lát", "target": "videt" },
+        { "known": "hall", "target": "audit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szarvas gyorsan fut.",
+      "options": ["Cervus celeriter currit.", "Ursus lente ambulat.", "Vulpes silenti eo."],
+      "correctAnswer": "Cervus celeriter currit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "nagy", "target": "magnus" },
+        { "known": "kicsi", "target": "parvus" },
+        { "known": "gyors", "target": "celer" },
+        { "known": "félénk", "target": "timidus" },
+        { "known": "okos", "target": "sapiens" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A bagoly éjszaka lát.",
+      "options": ["Bubo in nocte videt.", "Aquila in die volat.", "Lupus in luna ululat."],
+      "correctAnswer": "Bubo in nocte videt."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a nyúl?",
+      "options": ["Ubi est lepus?", "Quis est vulpes?", "Cur fugit cervus?"],
+      "correctAnswer": "Ubi est lepus?"
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az erdő sötét és nagy.",
+      "options": ["Silva obscura et magna est.", "Via longa et aspera est.", "Aqua pura et frigida est."],
+      "correctAnswer": "Silva obscura et magna est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "bagoly", "target": "bubo" },
+        { "known": "sas", "target": "aquila" },
+        { "known": "vaddisznó", "target": "aper" },
+        { "known": "lomb", "target": "frons" },
+        { "known": "ág", "target": "ramus" }
+      ]
+    }
+  }
+]

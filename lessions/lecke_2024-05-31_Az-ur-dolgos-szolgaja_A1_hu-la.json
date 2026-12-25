@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szolga dolgozik.",
+      "options": ["Servus laborat.", "Dominus dormit.", "Puer ludit."],
+      "correctAnswer": "Servus laborat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "úr", "target": "dominus" },
+        { "known": "szolga", "target": "servus" },
+        { "known": "munka", "target": "labor" },
+        { "known": "étel", "target": "cibus" },
+        { "known": "bor", "target": "vinum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az úr parancsol a szolgának.",
+      "options": ["Dominus servo iubet.", "Servus domino respondet.", "Pater filium vocat."],
+      "correctAnswer": "Dominus servo iubet."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kert", "target": "hortus" },
+        { "known": "szántóföld", "target": "ager" },
+        { "known": "ház", "target": "domus" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "kenyér", "target": "panis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szolga vizet hoz.",
+      "options": ["Servus aquam portat.", "Dominus vinum bibit.", "Ancilla panem parat."],
+      "correctAnswer": "Servus aquam portat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "dolgozik", "target": "laborat" },
+        { "known": "eszik", "target": "edit" },
+        { "known": "iszik", "target": "bibit" },
+        { "known": "sétál", "target": "ambulat" },
+        { "known": "szót fogad", "target": "paret" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a szolga?",
+      "options": ["Ubi est servus?", "Quis est dominus?", "Cur laboras?"],
+      "correctAnswer": "Ubi est servus?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "dolgos", "target": "sedulus" },
+        { "known": "lusta", "target": "piger" },
+        { "known": "jó", "target": "bonus" },
+        { "known": "rossz", "target": "malus" },
+        { "known": "fáradt", "target": "fessus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szolga a kertben van.",
+      "options": ["Servus in horto est.", "Dominus in villa dormit.", "Puer in via currit."],
+      "correctAnswer": "Servus in horto est."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az úr szereti a dolgos szolgát.",
+      "options": ["Dominus servum sedulum amat.", "Servus dominum timet.", "Pater puerum laudat."],
+      "correctAnswer": "Dominus servum sedulum amat."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Készítsd el a vacsorát!",
+      "options": ["Para cenam!", "Veni huc!", "Aperi portam!"],
+      "correctAnswer": "Para cenam!"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szolgáló", "target": "ancilla" },
+        { "known": "asztal", "target": "mensa" },
+        { "known": "vacsora", "target": "cena" },
+        { "known": "levél", "target": "epistula" },
+        { "known": "pénz", "target": "pecunia" }
+      ]
+    }
+  }
+]

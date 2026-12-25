@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az ünnep szép.",
+      "options": [
+        "Festum pulchrum est.",
+        "Bellum malum est.",
+        "Nox obscura est."
+      ],
+      "correctAnswer": "Festum pulchrum est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ünnep", "target": "festum" },
+        { "known": "ajándék", "target": "donum" },
+        { "known": "boldog", "target": "laetus" },
+        { "known": "ma", "target": "hodie" },
+        { "known": "család", "target": "familia" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Boldog vagyok.",
+      "options": [
+        "Laetus sum.",
+        "Tristis sum.",
+        "Fessus sum."
+      ],
+      "correctAnswer": "Laetus sum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ünnepel", "target": "celebrat" },
+        { "known": "énekel", "target": "cantat" },
+        { "known": "nevet", "target": "ridet" },
+        { "known": "eszik", "target": "edit" },
+        { "known": "iszik", "target": "bibit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Sok ajándék van.",
+      "options": [
+        "Multa dona sunt.",
+        "Pauci amici sunt.",
+        "Nulla rosa est."
+      ],
+      "correctAnswer": "Multa dona sunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "barát", "target": "amicus" },
+        { "known": "lakoma", "target": "convivium" },
+        { "known": "bor", "target": "vinum" },
+        { "known": "rózsa", "target": "rosa" },
+        { "known": "asztal", "target": "mensa" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a bor?",
+      "options": [
+        "Ubi est vinum?",
+        "Quid est donum?",
+        "Quis est amicus?"
+      ],
+      "correctAnswer": "Ubi est vinum?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szent", "target": "sanctus" },
+        { "known": "nagy", "target": "magnus" },
+        { "known": "új", "target": "novus" },
+        { "known": "első", "target": "primus" },
+        { "known": "minden", "target": "omnis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A család énekel.",
+      "options": [
+        "Familia cantat.",
+        "Miles pugnat.",
+        "Puer dormit."
+      ],
+      "correctAnswer": "Familia cantat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "éjszaka", "target": "nox" },
+        { "known": "fény", "target": "lux" },
+        { "known": "csillag", "target": "stella" },
+        { "known": "ég", "target": "caelum" },
+        { "known": "föld", "target": "terra" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Ma ünnepelünk.",
+      "options": [
+        "Hodie celebramus.",
+        "Cras laboramus.",
+        "Heri dormivimus."
+      ],
+      "correctAnswer": "Hodie celebramus."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretem az ünnepeket.",
+      "options": [
+        "Amo festa.",
+        "Odi bella.",
+        "Timeo silvas."
+      ],
+      "correctAnswer": "Amo festa."
+    }
+  }
+]

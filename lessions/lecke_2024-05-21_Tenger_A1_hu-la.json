@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A tenger nagy.",
+      "options": [
+        "Mare magnum est.",
+        "Terra parva est.",
+        "Caelum altum est."
+      ],
+      "correctAnswer": "Mare magnum est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tenger", "target": "mare" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "hajó", "target": "navis" },
+        { "known": "matróz", "target": "nauta" },
+        { "known": "part", "target": "litus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Látok egy hajót.",
+      "options": [
+        "Video navem.",
+        "Audio ventum.",
+        "Ambulo in litore."
+      ],
+      "correctAnswer": "Video navem."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "hal", "target": "piscis" },
+        { "known": "sziget", "target": "insula" },
+        { "known": "szél", "target": "ventus" },
+        { "known": "hullám", "target": "unda" },
+        { "known": "kék", "target": "caeruleus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A matróz hajózik.",
+      "options": [
+        "Nauta navigat.",
+        "Agricola laborat.",
+        "Puer natat."
+      ],
+      "correctAnswer": "Nauta navigat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kikötő", "target": "portus" },
+        { "known": "nap", "target": "sol" },
+        { "known": "homok", "target": "harena" },
+        { "known": "csónak", "target": "cymba" },
+        { "known": "vihar", "target": "tempestas" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a kikötő?",
+      "options": [
+        "Ubi est portus?",
+        "Quo vadis?",
+        "Unde venis?"
+      ],
+      "correctAnswer": "Ubi est portus?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "úszik", "target": "natat" },
+        { "known": "iszik", "target": "bibit" },
+        { "known": "mély", "target": "profundus" },
+        { "known": "széles", "target": "latus" },
+        { "known": "hideg", "target": "frigidus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A víz hideg.",
+      "options": [
+        "Aqua frigida est.",
+        "Ignis calidus est.",
+        "Vinum bonum est."
+      ],
+      "correctAnswer": "Aqua frigida est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "delfin", "target": "delphinus" },
+        { "known": "szikla", "target": "saxum" },
+        { "known": "csillag", "target": "stella" },
+        { "known": "ég", "target": "caelum" },
+        { "known": "folyó", "target": "flumen" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretjük a tengert.",
+      "options": [
+        "Amamus mare.",
+        "Timemus silvam.",
+        "Videmus urbem."
+      ],
+      "correctAnswer": "Amamus mare."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Halak vannak a vízben.",
+      "options": [
+        "Sunt pisces in aqua.",
+        "Sunt aves in caelo.",
+        "Sunt leones in terra."
+      ],
+      "correctAnswer": "Sunt pisces in aqua."
+    }
+  }
+]

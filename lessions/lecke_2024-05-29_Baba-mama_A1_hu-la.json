@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A baba alszik.",
+      "options": ["Infans dormit.", "Mater cantat.", "Pater laborat."],
+      "correctAnswer": "Infans dormit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "baba", "target": "infans" },
+        { "known": "anya", "target": "mater" },
+        { "known": "apa", "target": "pater" },
+        { "known": "gyermek", "target": "puer" },
+        { "known": "család", "target": "familia" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretem az anyámat.",
+      "options": ["Amo matrem meam.", "Video patrem meum.", "Audio infantem."],
+      "correctAnswer": "Amo matrem meam."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "bölcső", "target": "cunae" },
+        { "known": "tej", "target": "lac" },
+        { "known": "játék", "target": "ludus" },
+        { "known": "ház", "target": "domus" },
+        { "known": "ágy", "target": "lectus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A baba tejet iszik.",
+      "options": ["Infans lac bibit.", "Mater panem edit.", "Pater aquam videt."],
+      "correctAnswer": "Infans lac bibit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "sír", "target": "flet" },
+        { "known": "nevet", "target": "ridet" },
+        { "known": "játszik", "target": "ludit" },
+        { "known": "énekel", "target": "cantat" },
+        { "known": "ölel", "target": "amplectitur" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az anya énekel a babának.",
+      "options": ["Mater infanti cantat.", "Pater in horto est.", "Infans in cuna flet."],
+      "correctAnswer": "Mater infanti cantat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kicsi", "target": "parvus" },
+        { "known": "szép", "target": "pulcher" },
+        { "known": "édes", "target": "dulcis" },
+        { "known": "boldog", "target": "laetus" },
+        { "known": "drága", "target": "carus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A bölcső kicsi.",
+      "options": ["Cunae parvae sunt.", "Domus magna est.", "Lectus durus est."],
+      "correctAnswer": "Cunae parvae sunt."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a baba?",
+      "options": ["Ubi est infans?", "Quis est mater?", "Quid est hoc?"],
+      "correctAnswer": "Ubi est infans?"
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A baba nevet.",
+      "options": ["Infans ridet.", "Infans flet.", "Infans dormit."],
+      "correctAnswer": "Infans ridet."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szeretet", "target": "amor" },
+        { "known": "élet", "target": "vita" },
+        { "known": "lágy", "target": "mollis" },
+        { "known": "tiszta", "target": "purus" },
+        { "known": "első", "target": "primus" }
+      ]
+    }
+  }
+]

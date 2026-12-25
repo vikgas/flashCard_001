@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A csillagász az eget nézi.",
+      "options": ["Astronomus caelum spectat.", "Nauta mare videt.", "Agricola agrum arat."],
+      "correctAnswer": "Astronomus caelum spectat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "csillag", "target": "stella" },
+        { "known": "nap", "target": "sol" },
+        { "known": "hold", "target": "luna" },
+        { "known": "ég", "target": "caelum" },
+        { "known": "csillagász", "target": "astronomus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A csillagok fényesek az éjszakában.",
+      "options": ["Stellae clarae in nocte sunt.", "Sol calidus in die est.", "Aqua frigida in flumine est."],
+      "correctAnswer": "Stellae clarae in nocte sunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "éjszaka", "target": "nox" },
+        { "known": "fény", "target": "lux" },
+        { "known": "sötétség", "target": "tenebrae" },
+        { "known": "távcső", "target": "telescopium" },
+        { "known": "világ", "target": "mundus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A Nap egy nagy csillag.",
+      "options": ["Sol stella magna est.", "Luna parva terra est.", "Caelum caeruleum via est."],
+      "correctAnswer": "Sol stella magna est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "néz", "target": "spectat" },
+        { "known": "lát", "target": "videt" },
+        { "known": "számol", "target": "numerat" },
+        { "known": "tud", "target": "scit" },
+        { "known": "keres", "target": "quaerit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a Hold?",
+      "options": ["Ubi est Luna?", "Quis est astronomus?", "Quid est stella?"],
+      "correctAnswer": "Ubi est Luna?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fényes", "target": "clarus" },
+        { "known": "sötét", "target": "obscurus" },
+        { "known": "magas", "target": "altus" },
+        { "known": "távoli", "target": "remotus" },
+        { "known": "szép", "target": "pulcher" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A csillagász sokat tud a világról.",
+      "options": ["Astronomus multa de mundo scit.", "Puer parva de schola dicit.", "Nauta nihil de terra amat."],
+      "correctAnswer": "Astronomus multa de mundo scit."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Nézd a fényes csillagot!",
+      "options": ["Specta stellam claram!", "Audi vocem magnam!", "Para cenam bonam!"],
+      "correctAnswer": "Specta stellam claram!"
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az ég tiszta és kék.",
+      "options": ["Caelum purum et caeruleum est.", "Via longa et aspera est.", "Aqua mala et foeda est."],
+      "correctAnswer": "Caelum purum et caeruleum est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tudomány", "target": "scientia" },
+        { "known": "út", "target": "via" },
+        { "known": "tejszerű", "target": "lacteus" },
+        { "known": "szám", "target": "numerus" },
+        { "known": "idő", "target": "tempus" }
+      ]
+    }
+  }
+]

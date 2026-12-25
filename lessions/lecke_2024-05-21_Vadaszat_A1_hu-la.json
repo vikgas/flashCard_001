@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A vadász az erdőben sétál.",
+      "options": [
+        "Venator in silva ambulat.",
+        "Agricola in agro est.",
+        "Nauta in nave est."
+      ],
+      "correctAnswer": "Venator in silva ambulat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "vadász", "target": "venator" },
+        { "known": "erdő", "target": "silva" },
+        { "known": "nyíl", "target": "sagitta" },
+        { "known": "íj", "target": "arcus" },
+        { "known": "kutya", "target": "canis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Látok egy szarvast.",
+      "options": [
+        "Video cervum.",
+        "Video lupum.",
+        "Video ursum."
+      ],
+      "correctAnswer": "Video cervum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szarvas", "target": "cervus" },
+        { "known": "vaddisznó", "target": "aper" },
+        { "known": "farkas", "target": "lupus" },
+        { "known": "róka", "target": "vulpes" },
+        { "known": "nyúl", "target": "lepus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A kutya gyorsan fut.",
+      "options": [
+        "Canis celeriter currit.",
+        "Puer lente ambulat.",
+        "Avis alte volat."
+      ],
+      "correctAnswer": "Canis celeriter currit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fut", "target": "currit" },
+        { "known": "elkap", "target": "capit" },
+        { "known": "megöl", "target": "interficit" },
+        { "known": "rejtőzik", "target": "latet" },
+        { "known": "menekül", "target": "fugit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van az íj?",
+      "options": [
+        "Ubi est arcus?",
+        "Quis est venator?",
+        "Quid est hoc?"
+      ],
+      "correctAnswer": "Ubi est arcus?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "lándzsa", "target": "hasta" },
+        { "known": "háló", "target": "rete" },
+        { "known": "kürt", "target": "cornu" },
+        { "known": "nyom", "target": "vestigium" },
+        { "known": "hús", "target": "caro" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A vaddisznó veszélyes.",
+      "options": [
+        "Aper periculosus est.",
+        "Lepus timidus est.",
+        "Cervus celer est."
+      ],
+      "correctAnswer": "Aper periculosus est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fa", "target": "arbor" },
+        { "known": "bokor", "target": "frutex" },
+        { "known": "folyó", "target": "flumen" },
+        { "known": "hegy", "target": "mons" },
+        { "known": "mező", "target": "campus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A vadász elejti a farkast.",
+      "options": [
+        "Venator lupum capit.",
+        "Lupus ovem edit.",
+        "Canis leporem sequitur."
+      ],
+      "correctAnswer": "Venator lupum capit."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretünk vadászni.",
+      "options": [
+        "Amamus venari.",
+        "Odimus currere.",
+        "Timemus silvam."
+      ],
+      "correctAnswer": "Amamus venari."
+    }
+  }
+]

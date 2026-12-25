@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van az iskola?",
+      "options": [
+        "Ubi est schola?",
+        "Quis est magister?",
+        "Quid est hoc?"
+      ],
+      "correctAnswer": "Ubi est schola?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "iskola", "target": "schola" },
+        { "known": "tanár", "target": "magister" },
+        { "known": "diák", "target": "discipulus" },
+        { "known": "könyv", "target": "liber" },
+        { "known": "toll", "target": "calamus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A diák ír.",
+      "options": [
+        "Discipulus scribit.",
+        "Discipulus dormit.",
+        "Magister currit."
+      ],
+      "correctAnswer": "Discipulus scribit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tábla", "target": "tabula" },
+        { "known": "asztal", "target": "mensa" },
+        { "known": "szék", "target": "sella" },
+        { "known": "ajtó", "target": "ianua" },
+        { "known": "papír", "target": "charta" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Ez az én könyvem.",
+      "options": [
+        "Hic est liber meus.",
+        "Haec est via tua.",
+        "Ubi est liber?"
+      ],
+      "correctAnswer": "Hic est liber meus."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tanul", "target": "discit" },
+        { "known": "tanít", "target": "docet" },
+        { "known": "olvas", "target": "legit" },
+        { "known": "ír", "target": "scribit" },
+        { "known": "hallgat", "target": "audit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Nyisd ki a könyvet!",
+      "options": [
+        "Aperi librum!",
+        "Claude ianuam!",
+        "Sede in sella!"
+      ],
+      "correctAnswer": "Aperi librum!"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "okos", "target": "sapiens" },
+        { "known": "nehéz", "target": "difficilis" },
+        { "known": "könnyű", "target": "facilis" },
+        { "known": "jól", "target": "bene" },
+        { "known": "rosszul", "target": "male" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Mit csinál a tanár?",
+      "options": [
+        "Quid facit magister?",
+        "Ubi est magister?",
+        "Quis est magister?"
+      ],
+      "correctAnswer": "Quid facit magister?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "osztály", "target": "classis" },
+        { "known": "könyvtár", "target": "bibliotheca" },
+        { "known": "lány", "target": "puella" },
+        { "known": "fiú", "target": "puer" },
+        { "known": "barát", "target": "amicus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A könyv az asztalon van.",
+      "options": [
+        "Liber in mensa est.",
+        "Liber sub sella est.",
+        "Puer in horto est."
+      ],
+      "correctAnswer": "Liber in mensa est."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretek tanulni.",
+      "options": [
+        "Amo discere.",
+        "Odio scribere.",
+        "Nolo legere."
+      ],
+      "correctAnswer": "Amo discere."
+    }
+  }
+]

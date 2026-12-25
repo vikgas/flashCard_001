@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A tanár tanít.",
+      "options": ["Magister docet.", "Discipulus discit.", "Sacerdos orat."],
+      "correctAnswer": "Magister docet."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tanár", "target": "magister" },
+        { "known": "tanít", "target": "docet" },
+        { "known": "diák", "target": "discipulus" },
+        { "known": "tanul", "target": "discit" },
+        { "known": "iskola", "target": "schola" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A katona harcol.",
+      "options": ["Miles pugnat.", "Nauta navigat.", "Agricola laborat."],
+      "correctAnswer": "Miles pugnat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "katona", "target": "miles" },
+        { "known": "harcol", "target": "pugnat" },
+        { "known": "vezér", "target": "dux" },
+        { "known": "kard", "target": "gladius" },
+        { "known": "háború", "target": "bellum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A kereskedő elad.",
+      "options": ["Mercator vendit.", "Emptor emit.", "Iudex iudicat."],
+      "correctAnswer": "Mercator vendit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "elad", "target": "vendit" },
+        { "known": "vesz", "target": "emit" },
+        { "known": "vevő", "target": "emptor" },
+        { "known": "pénz", "target": "pecunia" },
+        { "known": "bolt", "target": "taberna" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az orvos gyógyít.",
+      "options": ["Medicus curat.", "Aegrotus dolet.", "Puer ridet."],
+      "correctAnswer": "Medicus curat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "orvos", "target": "medicus" },
+        { "known": "gyógyít", "target": "curat" },
+        { "known": "beteg", "target": "aegrotus" },
+        { "known": "élet", "target": "vita" },
+        { "known": "halál", "target": "mors" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A Nap süt.",
+      "options": ["Sol lucet.", "Luna fulget.", "Aqua fluit."],
+      "correctAnswer": "Sol lucet."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A madár repül.",
+      "options": ["Avis volat.", "Piscis natat.", "Canis currit."],
+      "correctAnswer": "Avis volat."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A bíró ítélkezik.",
+      "options": ["Iudex iudicat.", "Testis dicit.", "Servus paret."],
+      "correctAnswer": "Iudex iudicat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "repül", "target": "volat" },
+        { "known": "úszik", "target": "natat" },
+        { "known": "ítélkezik", "target": "iudicat" },
+        { "known": "süt (fény)", "target": "lucet" },
+        { "known": "szalad", "target": "currit" }
+      ]
+    }
+  }
+]

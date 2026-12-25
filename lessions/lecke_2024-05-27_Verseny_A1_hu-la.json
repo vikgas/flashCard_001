@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A verseny elkezdődik.",
+      "options": [
+        "Certamen incipit.",
+        "Bellum venit.",
+        "Puer dormit."
+      ],
+      "correctAnswer": "Certamen incipit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "verseny", "target": "certamen" },
+        { "known": "futó", "target": "cursor" },
+        { "known": "ló", "target": "equus" },
+        { "known": "stadion", "target": "stadium" },
+        { "known": "díj", "target": "praemium" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Ki a győztes?",
+      "options": [
+        "Quis est victor?",
+        "Ubi est nauta?",
+        "Quid est hoc?"
+      ],
+      "correctAnswer": "Quis est victor?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "gyors", "target": "celer" },
+        { "known": "lassú", "target": "lentus" },
+        { "known": "első", "target": "primus" },
+        { "known": "utolsó", "target": "ultimus" },
+        { "known": "bátor", "target": "fortis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A lovak gyorsan futnak.",
+      "options": [
+        "Equi celeriter currunt.",
+        "Aves alte volant.",
+        "Pisces natant."
+      ],
+      "correctAnswer": "Equi celeriter currunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fut", "target": "currit" },
+        { "known": "győz", "target": "vincit" },
+        { "known": "harcol", "target": "pugnat" },
+        { "known": "néz", "target": "spectat" },
+        { "known": "tapsol", "target": "plaudit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Látom a stadiont.",
+      "options": [
+        "Video stadium.",
+        "Audio vocem.",
+        "Habeo librum."
+      ],
+      "correctAnswer": "Video stadium."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "arany", "target": "aurum" },
+        { "known": "ezüst", "target": "argentum" },
+        { "known": "korona", "target": "corona" },
+        { "known": "pálmaág", "target": "palma" },
+        { "known": "olajág", "target": "oliva" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Megkapod a jutalmat.",
+      "options": [
+        "Accipis praemium.",
+        "Vendes cibum.",
+        "Emi aquam."
+      ],
+      "correctAnswer": "Accipis praemium."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "nép", "target": "populus" },
+        { "known": "tömeg", "target": "turba" },
+        { "known": "zaj", "target": "clamor" },
+        { "known": "jel", "target": "signum" },
+        { "known": "kapu", "target": "porta" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A verseny nehéz.",
+      "options": [
+        "Certamen difficile est.",
+        "Via longa est.",
+        "Panis bonus est."
+      ],
+      "correctAnswer": "Certamen difficile est."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretem a versenyeket.",
+      "options": [
+        "Amo certamina.",
+        "Odi bella.",
+        "Timeo lupos."
+      ],
+      "correctAnswer": "Amo certamina."
+    }
+  }
+]

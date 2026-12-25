@@ -1,0 +1,14 @@
+
+A következő vizuális komponensek régi verziói törlésre kerültek és újra lettek írva a 'components' könyvtárban:
+
+- MultipleChoiceCard (V1)
+- MatchingCard (V1)
+- LanguageSelector (V1)
+- SettingsSelector (V1)
+- LessonConfigurator (V1)
+- LessonProgress (V1)
+- LessonSelector (V1)
+- SavedLessonsList (V1)
+- LoadingSpinner (V1)
+
+Az alkalmazás mostantól a V2-es, modernizált komponenseket használja.

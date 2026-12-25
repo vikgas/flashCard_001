@@ -13,7 +13,7 @@ export interface MatchingSetData {
   pairs: MatchingPair[];
 }
 
-export type LearningMethod = 'multipleChoice' | 'matching';
+export type LearningMethod = 'multipleChoice' | 'matching' | 'mixed';
 
 export interface Language {
   code: string;
@@ -26,9 +26,9 @@ export interface Difficulty {
   description: string;
 }
 
-export type AppMode = 'practice' | 'lesson';
+export type AppMode = 'practice' | 'lesson' | 'review';
 
-export type LessonState = 'configuring' | 'generating' | 'inProgress' | 'reviewing' | 'completed';
+export type LessonState = 'choosing' | 'configuring' | 'loadingSaved' | 'generating' | 'inProgress' | 'reviewing' | 'completed';
 
 export type LessonTask = {
   type: 'multipleChoice';
@@ -37,3 +37,13 @@ export type LessonTask = {
   type: 'matching';
   data: MatchingSetData;
 };
+
+export interface SavedLessonMeta {
+  filename: string;
+  date: string;
+  topic: string;
+  knownLanguage: string;
+  targetLanguage: string;
+  difficulty: string;
+  taskCount: number;
+}

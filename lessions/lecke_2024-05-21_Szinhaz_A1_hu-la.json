@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A színházban vagyunk.",
+      "options": [
+        "In theatro sumus.",
+        "In foro sumus.",
+        "In schola sumus."
+      ],
+      "correctAnswer": "In theatro sumus."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "színház", "target": "theatrum" },
+        { "known": "színész", "target": "actor" },
+        { "known": "néző", "target": "spectator" },
+        { "known": "darab", "target": "fabula" },
+        { "known": "költő", "target": "poeta" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A színész jól játszik.",
+      "options": [
+        "Actor bene agit.",
+        "Nauta bene navigat.",
+        "Agricola bene arat."
+      ],
+      "correctAnswer": "Actor bene agit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "színpad", "target": "scaena" },
+        { "known": "maszk", "target": "persona" },
+        { "known": "kórus", "target": "chorus" },
+        { "known": "zene", "target": "musica" },
+        { "known": "tánc", "target": "saltatio" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Nézzük a komédiát.",
+      "options": [
+        "Spectamus comoediam.",
+        "Legimus librum.",
+        "Scribimus epistulam."
+      ],
+      "correctAnswer": "Spectamus comoediam."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tapsol", "target": "plaudit" },
+        { "known": "nevet", "target": "ridet" },
+        { "known": "sír", "target": "flet" },
+        { "known": "belép", "target": "intrat" },
+        { "known": "kimegy", "target": "exit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Ki a színész?",
+      "options": [
+        "Quis est actor?",
+        "Ubi est theatrum?",
+        "Quid est fabula?"
+      ],
+      "correctAnswer": "Quis est actor?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "komédia", "target": "comoedia" },
+        { "known": "tragédia", "target": "tragoedia" },
+        { "known": "hang", "target": "vox" },
+        { "known": "arc", "target": "facies" },
+        { "known": "művészet", "target": "ars" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A közönség tapsol.",
+      "options": [
+        "Spectatores plaudunt.",
+        "Milites pugnant.",
+        "Discipuli discunt."
+      ],
+      "correctAnswer": "Spectatores plaudunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "jegy", "target": "tessera" },
+        { "known": "ülés", "target": "sedes" },
+        { "known": "sor", "target": "ordo" },
+        { "known": "csend", "target": "silentium" },
+        { "known": "zaj", "target": "clamor" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretem a színházat.",
+      "options": [
+        "Amo theatrum.",
+        "Timeo bellum.",
+        "Video mare."
+      ],
+      "correctAnswer": "Amo theatrum."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A történet szomorú.",
+      "options": [
+        "Fabula tristis est.",
+        "Urbs magna est.",
+        "Vita laeta est."
+      ],
+      "correctAnswer": "Fabula tristis est."
+    }
+  }
+]

@@ -1,6 +1,7 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import type { MultipleChoiceCardData, MatchingSetData, LessonTask } from '../types';
 
+// Initializing the Gemini API client with the API key from environment variables
 const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
 
 const getLanguageName = (code: string) => {
@@ -36,8 +37,9 @@ export const generateMultipleChoiceCard = async (knownLanguage: string, targetLa
     const topicInstruction = topic.trim() ? ` The sentence must be about the following topic: "${topic.trim()}".` : '';
     const prompt = `You are a language learning assistant. Generate a simple sentence in ${getLanguageName(knownLanguage)}.${topicInstruction} Then provide one correct translation and two plausible but incorrect translations in ${getLanguageName(targetLanguage)}. The difficulty level should be ${difficultyDescription}. The options must be shuffled. Provide the output in the specified JSON format.`;
 
+    // Fix: Using 'gemini-3-flash-preview' for basic text generation tasks
     const response = await ai.models.generateContent({
-        model: "gemini-2.5-flash",
+        model: "gemini-3-flash-preview",
         contents: prompt,
         config: {
             responseMimeType: "application/json",
@@ -57,7 +59,8 @@ export const generateMultipleChoiceCard = async (knownLanguage: string, targetLa
         },
     });
 
-    const data = JSON.parse(response.text);
+    // Fix: Directly accessing the .text property of the response object
+    const data = JSON.parse(response.text || '{}');
     return data as MultipleChoiceCardData;
   } catch (error) {
     console.error("Error generating multiple choice card:", error);
@@ -73,8 +76,9 @@ export const generateMatchingSet = async (knownLanguage: string, targetLanguage:
     const topicInstruction = topic.trim() ? ` The sentences must be about the following topic: "${topic.trim()}".` : '';
     const prompt = `You are a language learning assistant. Generate 5 unique, simple sentences in ${getLanguageName(knownLanguage)} and their correct translations in ${getLanguageName(targetLanguage)}.${topicInstruction} The difficulty level should be ${difficultyDescription}. Provide the output in the specified JSON format.`;
 
+    // Fix: Using 'gemini-3-flash-preview' for basic text generation tasks
     const response = await ai.models.generateContent({
-        model: "gemini-2.5-flash",
+        model: "gemini-3-flash-preview",
         contents: prompt,
         config: {
             responseMimeType: "application/json",
@@ -98,7 +102,8 @@ export const generateMatchingSet = async (knownLanguage: string, targetLanguage:
         },
     });
 
-    const data = JSON.parse(response.text);
+    // Fix: Directly accessing the .text property of the response object
+    const data = JSON.parse(response.text || '{}');
     return data as MatchingSetData;
   } catch (error) {
     console.error("Error generating matching set:", error);

@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Ki a barátod?",
+      "options": [
+        "Quis est amicus tuus?",
+        "Ubi est domus tua?",
+        "Quid facis hodie?"
+      ],
+      "correctAnswer": "Quis est amicus tuus?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "barát", "target": "amicus" },
+        { "known": "barátnő", "target": "amica" },
+        { "known": "ellenség", "target": "inimicus" },
+        { "known": "szeretet", "target": "amor" },
+        { "known": "bizalom", "target": "fides" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Van egy jó barátom.",
+      "options": [
+        "Habeo bonum amicum.",
+        "Video malum canem.",
+        "Ambulo in horto."
+      ],
+      "correctAnswer": "Habeo bonum amicum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "boldog", "target": "felix" },
+        { "known": "szomorú", "target": "tristis" },
+        { "known": "együtt", "target": "una" },
+        { "known": "egyedül", "target": "solus" },
+        { "known": "mindig", "target": "semper" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A barátok együtt sétálnak.",
+      "options": [
+        "Amici una ambulant.",
+        "Pueri in schola dormiunt.",
+        "Milites in bello pugnant."
+      ],
+      "correctAnswer": "Amici una ambulant."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ad", "target": "dat" },
+        { "known": "kap", "target": "accipit" },
+        { "known": "ajándék", "target": "donum" },
+        { "known": "hűség", "target": "fidelitas" },
+        { "known": "igaz", "target": "verus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A barátság örök.",
+      "options": [
+        "Amicitia est aeterna.",
+        "Vita est brevis.",
+        "Via est longa."
+      ],
+      "correctAnswer": "Amicitia est aeterna."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kedves", "target": "carus" },
+        { "known": "jószívű", "target": "benignus" },
+        { "known": "őszinte", "target": "sincerus" },
+        { "known": "hazug", "target": "mendax" },
+        { "known": "bátor", "target": "fortis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szereted a barátodat?",
+      "options": [
+        "Amasne amicum tuum?",
+        "Videsne montem?",
+        "Audisne vocem?"
+      ],
+      "correctAnswer": "Amasne amicum tuum?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ismerős", "target": "notus" },
+        { "known": "idegen", "target": "ignotus" },
+        { "known": "szomszéd", "target": "vicinus" },
+        { "known": "társ", "target": "socius" },
+        { "known": "vendég", "target": "hospes" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Köszönöm, barátom.",
+      "options": [
+        "Gratias tibi ago, amice.",
+        "Salve, magister.",
+        "Vale, pater."
+      ],
+      "correctAnswer": "Gratias tibi ago, amice."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "találkozik", "target": "occurrit" },
+        { "known": "beszélget", "target": "colloquitur" },
+        { "known": "nevet", "target": "ridet" },
+        { "known": "sír", "target": "flet" },
+        { "known": "segít", "target": "adiuvat" }
+      ]
+    }
+  }
+]

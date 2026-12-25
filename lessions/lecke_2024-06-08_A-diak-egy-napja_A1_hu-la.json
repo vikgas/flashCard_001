@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A diák reggel felkel.",
+      "options": ["Discipulus mane surgit.", "Magister nocte dormit.", "Puer in horto ludit."],
+      "correctAnswer": "Discipulus mane surgit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "diák", "target": "discipulus" },
+        { "known": "iskola", "target": "schola" },
+        { "known": "tanár", "target": "magister" },
+        { "known": "könyv", "target": "liber" },
+        { "known": "tábla", "target": "tabula" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A diák reggelit eszik.",
+      "options": ["Discipulus ientaculum edit.", "Servus aquam portat.", "Civis togam induit."],
+      "correctAnswer": "Discipulus ientaculum edit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kenyér", "target": "panis" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "tej", "target": "lac" },
+        { "known": "méz", "target": "mel" },
+        { "known": "tojás", "target": "ovum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A fiú iskolába megy.",
+      "options": ["Puer ad scholam it.", "Nauta ad mare navigat.", "Agricola in agro est."],
+      "correctAnswer": "Puer ad scholam it."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "megy", "target": "it" },
+        { "known": "fut", "target": "currit" },
+        { "known": "siet", "target": "properat" },
+        { "known": "sétál", "target": "ambulat" },
+        { "known": "áll", "target": "stat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A tanár belép az iskolába.",
+      "options": ["Magister in scholam intrat.", "Discipulus e fenestra spectat.", "Ancilla ianuam claudit."],
+      "correctAnswer": "Magister in scholam intrat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kapu", "target": "porta" },
+        { "known": "ajtó", "target": "ianua" },
+        { "known": "ablak", "target": "fenestra" },
+        { "known": "fal", "target": "murus" },
+        { "known": "asztal", "target": "mensa" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A diák könyvet olvas.",
+      "options": ["Discipulus librum legit.", "Puer pilam iacit.", "Canis in via latrat."],
+      "correctAnswer": "Discipulus librum legit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "olvas", "target": "legit" },
+        { "known": "ír", "target": "scribit" },
+        { "known": "hallgat", "target": "audit" },
+        { "known": "beszél", "target": "dicit" },
+        { "known": "tanul", "target": "discit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Tollam és táblám van.",
+      "options": ["Stilum et tabulam habeo.", "Librum et chartam video.", "Magistrum et amicum audio."],
+      "correctAnswer": "Stilum et tabulam habeo."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "toll", "target": "stilus" },
+        { "known": "papír", "target": "charta" },
+        { "known": "tinta", "target": "atramentum" },
+        { "known": "betű", "target": "littera" },
+        { "known": "szó", "target": "verbum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A tanár megdicséri a fiúkat.",
+      "options": ["Magister pueros laudat.", "Discipulus magistrum timet.", "Pueri in schola rident."],
+      "correctAnswer": "Magister pueros laudat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "jó", "target": "bonus" },
+        { "known": "rossz", "target": "malus" },
+        { "known": "okos", "target": "sapiens" },
+        { "known": "lusta", "target": "piger" },
+        { "known": "dolgos", "target": "sedulus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Délben a diákok ebédelnek.",
+      "options": ["Meridie discipuli prandent.", "Mane pueri student.", "Nocte omnes dormiunt."],
+      "correctAnswer": "Meridie discipuli prandent."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "reggel", "target": "mane" },
+        { "known": "dél", "target": "meridies" },
+        { "known": "este", "target": "vesper" },
+        { "known": "éjszaka", "target": "nox" },
+        { "known": "ma", "target": "hodie" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A barátokkal a kertben játszom.",
+      "options": ["Cum amicis in horto ludo.", "In schola librum lego.", "Domum celeriter curro."],
+      "correctAnswer": "Cum amicis in horto ludo."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "barát", "target": "amicus" },
+        { "known": "barátnő", "target": "amica" },
+        { "known": "társ", "target": "socius" },
+        { "known": "gyermek", "target": "puer" },
+        { "known": "lány", "target": "puella" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Délután hazatérek.",
+      "options": ["Post meridiem domum redeo.", "Mane e domo exeo.", "Nocte in lecto sum."],
+      "correctAnswer": "Post meridiem domum redeo."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ház", "target": "domus" },
+        { "known": "otthon", "target": "domi" },
+        { "known": "szoba", "target": "cubiculum" },
+        { "known": "ágy", "target": "lectus" },
+        { "known": "kert", "target": "hortus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A diák megírja a házi feladatot.",
+      "options": ["Discipulus pensa scribit.", "Magister librum claudit.", "Puer in via sedet."],
+      "correctAnswer": "Discipulus pensa scribit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "feladat", "target": "pensum" },
+        { "known": "munka", "target": "labor" },
+        { "known": "könyvtár", "target": "bibliotheca" },
+        { "known": "tudomány", "target": "scientia" },
+        { "known": "bölcsesség", "target": "sapientia" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Este a diák alszik.",
+      "options": ["Vesperi discipulus dormit.", "Mane discipulus surgit.", "Meridie discipulus edit."],
+      "correctAnswer": "Vesperi discipulus dormit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "alszik", "target": "dormit" },
+        { "known": "pihen", "target": "quiescit" },
+        { "known": "álmodik", "target": "somniat" },
+        { "known": "ébred", "target": "expergiscitur" },
+        { "known": "hallgat", "target": "tacet" }
+      ]
+    }
+  }
+]

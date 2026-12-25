@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A gladiátor harcol.",
+      "options": [
+        "Gladiator pugnat.",
+        "Nauta navigat.",
+        "Sacerdos orat."
+      ],
+      "correctAnswer": "Gladiator pugnat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "aréna", "target": "arena" },
+        { "known": "gladiátor", "target": "gladiator" },
+        { "known": "kard", "target": "gladius" },
+        { "known": "pajzs", "target": "scutum" },
+        { "known": "vér", "target": "sanguis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a császár?",
+      "options": [
+        "Ubi est imperator?",
+        "Quis est miles?",
+        "Quid est spectaculum?"
+      ],
+      "correctAnswer": "Ubi est imperator?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "nép", "target": "populus" },
+        { "known": "tömeg", "target": "turba" },
+        { "known": "látványosság", "target": "spectaculum" },
+        { "known": "állat", "target": "bestia" },
+        { "known": "oroszlán", "target": "leo" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A nép kiabál.",
+      "options": [
+        "Populus clamat.",
+        "Puer ridet.",
+        "Magister docet."
+      ],
+      "correctAnswer": "Populus clamat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "harcol", "target": "pugnat" },
+        { "known": "győz", "target": "vincit" },
+        { "known": "meghal", "target": "perit" },
+        { "known": "néz", "target": "spectat" },
+        { "known": "lát", "target": "videt" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Látom az arénát.",
+      "options": [
+        "Video arenam.",
+        "Audio vocem.",
+        "Habeo gladium."
+      ],
+      "correctAnswer": "Video arenam."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "homok", "target": "harena" },
+        { "known": "fegyver", "target": "arma" },
+        { "known": "sisak", "target": "galea" },
+        { "known": "lándzsa", "target": "hasta" },
+        { "known": "győzelem", "target": "victoria" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az oroszlán nagy.",
+      "options": [
+        "Leo magnus est.",
+        "Canis parvus est.",
+        "Facies pulchra est."
+      ],
+      "correctAnswer": "Leo magnus est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "bátor", "target": "fortis" },
+        { "known": "kegyetlen", "target": "crudelis" },
+        { "known": "erős", "target": "validus" },
+        { "known": "híres", "target": "notus" },
+        { "known": "veszélyes", "target": "periculosus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Gladiátorok vannak az arénában.",
+      "options": [
+        "Gladiatores in arena sunt.",
+        "Milites in castris sunt.",
+        "Nautae in mari sunt."
+      ],
+      "correctAnswer": "Gladiatores in arena sunt."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A győzelem szép.",
+      "options": [
+        "Victoria pulchra est.",
+        "Pugna periculosa est.",
+        "Vita brevis est."
+      ],
+      "correctAnswer": "Victoria pulchra est."
+    }
+  }
+]

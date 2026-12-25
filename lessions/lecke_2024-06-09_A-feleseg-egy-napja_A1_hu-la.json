@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A feleség reggel ébred.",
+      "options": ["Uxor mane expergiscitur.", "Maritus nocte dormit.", "Ancilla in horto laborat."],
+      "correctAnswer": "Uxor mane expergiscitur."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "feleség", "target": "uxor" },
+        { "known": "anya", "target": "mater" },
+        { "known": "ház", "target": "domus" },
+        { "known": "rabszolganő", "target": "ancilla" },
+        { "known": "szoba", "target": "cubiculum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Felveszi a szép sztoláját.",
+      "options": ["Stolam pulchram induit.", "Togam albam capit.", "Sarcina gravis est."],
+      "correctAnswer": "Stolam pulchram induit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ruha", "target": "vestis" },
+        { "known": "ékszer", "target": "ornamentum" },
+        { "known": "gyűrű", "target": "anulus" },
+        { "known": "tükör", "target": "speculum" },
+        { "known": "fésű", "target": "pecten" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A feleség hívja a rabszolganőt.",
+      "options": ["Matrona ancillam vocat.", "Servus dominum audit.", "Puer pilam iacit."],
+      "correctAnswer": "Matrona ancillam vocat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "hív", "target": "vocat" },
+        { "known": "parancsol", "target": "iubet" },
+        { "known": "segít", "target": "adiuvat" },
+        { "known": "tisztít", "target": "purgat" },
+        { "known": "készít", "target": "parat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Megnézi az ételt a konyhában.",
+      "options": ["Cibum in culina spectat.", "Aquam in horto videt.", "Librum in schola legit."],
+      "correctAnswer": "Cibum in culina spectat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "konyha", "target": "culina" },
+        { "known": "étel", "target": "cibus" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "tűz", "target": "ignis" },
+        { "known": "fazék", "target": "olla" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A gyerekek az anyjukat szeretik.",
+      "options": ["Liberi matrem amant.", "Pueri in via pugnant.", "Puella rosam videt."],
+      "correctAnswer": "Liberi matrem amant."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fiú", "target": "filius" },
+        { "known": "lány", "target": "filia" },
+        { "known": "férj", "target": "maritus" },
+        { "known": "gyermekek", "target": "liberi" },
+        { "known": "család", "target": "familia" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A matróna gyapjút fon.",
+      "options": ["Matrona lanam facit.", "Miles gladium capit.", "Nauta mare navigat."],
+      "correctAnswer": "Matrona lanam facit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "gyapjú", "target": "lana" },
+        { "known": "fon", "target": "net" },
+        { "known": "sző", "target": "texit" },
+        { "known": "tű", "target": "acus" },
+        { "known": "fonál", "target": "filum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A feleség a templomba megy imádkozni.",
+      "options": ["Uxor ad templum oratum it.", "Civis ad forum properat.", "Pastor in campo est."],
+      "correctAnswer": "Uxor ad templum oratum it."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "templom", "target": "templum" },
+        { "known": "istennő", "target": "dea" },
+        { "known": "oltár", "target": "ara" },
+        { "known": "ima", "target": "precis" },
+        { "known": "áldozat", "target": "sacrificium" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az utcán találkozik a barátnőjével.",
+      "options": ["In via amicae occurrit.", "In horto avem videt.", "In domo silens est."],
+      "correctAnswer": "In via amicae occurrit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "barátnő", "target": "amica" },
+        { "known": "utca", "target": "via" },
+        { "known": "beszélget", "target": "colloquitur" },
+        { "known": "lát", "target": "videt" },
+        { "known": "üdvözöl", "target": "salutat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A férj este tér haza.",
+      "options": ["Maritus vesperi domum redit.", "Filius mane ad scholam it.", "Filia in cubiculo est."],
+      "correctAnswer": "Maritus vesperi domum redit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "reggel", "target": "mane" },
+        { "known": "dél", "target": "meridies" },
+        { "known": "este", "target": "vesper" },
+        { "known": "éjszaka", "target": "nox" },
+        { "known": "ma", "target": "hodie" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A feleség vacsorát készít a férjnek.",
+      "options": ["Uxor cenam marito parat.", "Ancilla lectum sternit.", "Puer panem edit."],
+      "correctAnswer": "Uxor cenam marito parat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "vacsora", "target": "cena" },
+        { "known": "asztal", "target": "mensa" },
+        { "known": "bor", "target": "vinum" },
+        { "known": "kenyér", "target": "panis" },
+        { "known": "hús", "target": "caro" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A család boldogan eszik.",
+      "options": ["Familia laete edit.", "Milites ferociter pugnant.", "Lupus ovem terret."],
+      "correctAnswer": "Familia laete edit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "boldog", "target": "laeta" },
+        { "known": "szép", "target": "pulchra" },
+        { "known": "jó", "target": "bona" },
+        { "known": "fáradt", "target": "fessa" },
+        { "known": "kedves", "target": "cara" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Éjszaka a feleség az ágyban pihen.",
+      "options": ["Nocte uxor in lecto quiescit.", "Mane matrona surgit.", "Interim servus laborat."],
+      "correctAnswer": "Nocte uxor in lecto quiescit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "alszik", "target": "dormit" },
+        { "known": "pihen", "target": "quiescit" },
+        { "known": "álmodik", "target": "somniat" },
+        { "known": "lámpa", "target": "lucerna" },
+        { "known": "ágy", "target": "lectus" }
+      ]
+    }
+  }
+]

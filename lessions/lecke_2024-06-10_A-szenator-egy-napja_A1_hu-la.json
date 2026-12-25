@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szenátor korán reggel felkel.",
+      "options": ["Senator mane mature surgit.", "Servus in culina laborat.", "Puer in horto dormit."],
+      "correctAnswer": "Senator mane mature surgit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szenátor", "target": "senator" },
+        { "known": "úr", "target": "dominus" },
+        { "known": "reggel", "target": "mane" },
+        { "known": "ház", "target": "domus" },
+        { "known": "felkel", "target": "surgit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A kliensek üdvözlik az urat.",
+      "options": ["Clientes dominum salutant.", "Senator ad forum it.", "Nauta mare videt."],
+      "correctAnswer": "Clientes dominum salutant."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kliens", "target": "cliens" },
+        { "known": "üdvözlés", "target": "salutatio" },
+        { "known": "védelmező", "target": "patronus" },
+        { "known": "tömeg", "target": "turba" },
+        { "known": "üdvözöl", "target": "salutat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szenátor felveszi a fehér tógáját.",
+      "options": ["Senator togam albam induit.", "Uxor stolam parat.", "Miles gladium capit."],
+      "correctAnswer": "Senator togam albam induit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tóga", "target": "toga" },
+        { "known": "fehér", "target": "albus" },
+        { "known": "bíbor", "target": "purpura" },
+        { "known": "öltözik", "target": "induit" },
+        { "known": "ruha", "target": "vestis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szenátor a Kúriába siet.",
+      "options": ["Senator ad Curiam properat.", "Discipulus in scholam it.", "Agricola in agro est."],
+      "correctAnswer": "Senator ad Curiam properat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Kúria", "target": "Curia" },
+        { "known": "főtér", "target": "forum" },
+        { "known": "város", "target": "urbs" },
+        { "known": "épület", "target": "aedificium" },
+        { "known": "siet", "target": "properat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Sok szenátor van a templomban.",
+      "options": ["Multi senatores in templo sunt.", "Pauci pueri in via sunt.", "Nulla feles in domo est."],
+      "correctAnswer": "Multi senatores in templo sunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "atya", "target": "pater" },
+        { "known": "tanács", "target": "consilium" },
+        { "known": "nép", "target": "populus" },
+        { "known": "törvény", "target": "lex" },
+        { "known": "szent", "target": "sacer" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szenátor elmondja a véleményét.",
+      "options": ["Senator sententiam dicit.", "Magister librum legit.", "Actor in scaena est."],
+      "correctAnswer": "Senator sententiam dicit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "vélemény", "target": "sententia" },
+        { "known": "szó", "target": "verbum" },
+        { "known": "hang", "target": "vox" },
+        { "known": "beszél", "target": "loquitur" },
+        { "known": "hallgat", "target": "audit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A szenátorok szavaznak.",
+      "options": ["Senatores vota dant.", "Pueri pila ludunt.", "Nautae vela pandunt."],
+      "correctAnswer": "Senatores vota dant."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szavazat", "target": "votum" },
+        { "known": "ad", "target": "dat" },
+        { "known": "igaz", "target": "verus" },
+        { "known": "jó", "target": "bonus" },
+        { "known": "rossz", "target": "malus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Délután a fürdőbe mennek.",
+      "options": ["Post meridiem ad thermas eunt.", "Mane ientaculum edunt.", "Vesperi domi sunt."],
+      "correctAnswer": "Post meridiem ad thermas eunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fürdő", "target": "thermae" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "meleg", "target": "calidus" },
+        { "known": "hideg", "target": "frigidus" },
+        { "known": "úszik", "target": "natat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A barátok a köztársaságról beszélgetnek.",
+      "options": ["Amici de re publica colloquuntur.", "Servi de domino tacent.", "Canis de feles latrat."],
+      "correctAnswer": "Amici de re publica colloquuntur."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "köztársaság", "target": "res publica" },
+        { "known": "állam", "target": "civitas" },
+        { "known": "barát", "target": "amicus" },
+        { "known": "béke", "target": "pax" },
+        { "known": "háború", "target": "bellum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Este nagy lakomát tartanak.",
+      "options": ["Vesperi magnum convivium habent.", "Mane parvum panem edunt.", "Nocte nihil vident."],
+      "correctAnswer": "Vesperi magnum convivium habent."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "lakoma", "target": "convivium" },
+        { "known": "vacsora", "target": "cena" },
+        { "known": "bor", "target": "vinum" },
+        { "known": "kenyér", "target": "panis" },
+        { "known": "asztal", "target": "mensa" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A rabszolgák bort töltenek.",
+      "options": ["Servi vinum fundunt.", "Senator librum scribit.", "Uxor aquam bibit."],
+      "correctAnswer": "Servi vinum fundunt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tölt", "target": "fundit" },
+        { "known": "iszik", "target": "bibit" },
+        { "known": "eszik", "target": "edit" },
+        { "known": "szolga", "target": "servus" },
+        { "known": "kupa", "target": "poculum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Végül a szenátor az ágyban alszik.",
+      "options": ["Tandem senator in lecto dormit.", "Mane dominus surgit.", "Interim familia ridet."],
+      "correctAnswer": "Tandem senator in lecto dormit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "pihen", "target": "quiescit" },
+        { "known": "alszik", "target": "dormit" },
+        { "known": "ágy", "target": "lectus" },
+        { "known": "fáradt", "target": "fessus" },
+        { "known": "éjszaka", "target": "nox" }
+      ]
+    }
+  }
+]

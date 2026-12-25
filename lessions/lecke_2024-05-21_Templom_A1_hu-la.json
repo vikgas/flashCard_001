@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A templom szent.",
+      "options": [
+        "Templum sacrum est.",
+        "Domus parva est.",
+        "Forum magnum est."
+      ],
+      "correctAnswer": "Templum sacrum est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "templom", "target": "templum" },
+        { "known": "isten", "target": "deus" },
+        { "known": "oltár", "target": "ara" },
+        { "known": "pap", "target": "sacerdos" },
+        { "known": "imádkozik", "target": "orat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van az oltár?",
+      "options": [
+        "Ubi est ara?",
+        "Quis est sacerdos?",
+        "Quid est donum?"
+      ],
+      "correctAnswer": "Ubi est ara?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "áldoz", "target": "sacrificat" },
+        { "known": "ad", "target": "dat" },
+        { "known": "kér", "target": "rogat" },
+        { "known": "lát", "target": "videt" },
+        { "known": "hall", "target": "audit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A pap a templomban van.",
+      "options": [
+        "Sacerdos in templo est.",
+        "Agricola in agro est.",
+        "Nauta in navi est."
+      ],
+      "correctAnswer": "Sacerdos in templo est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szent", "target": "sacer" },
+        { "known": "kegyes", "target": "pius" },
+        { "known": "isteni", "target": "divinus" },
+        { "known": "magas", "target": "altus" },
+        { "known": "régi", "target": "antiquus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Imádkozom az Istenhez.",
+      "options": [
+        "Oro deum.",
+        "Video canem.",
+        "Ambulo in via."
+      ],
+      "correctAnswer": "Oro deum."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szobor", "target": "statua" },
+        { "known": "ajándék", "target": "donum" },
+        { "known": "láng", "target": "flamma" },
+        { "known": "füst", "target": "fumus" },
+        { "known": "olaj", "target": "oleum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Adunk ajándékokat.",
+      "options": [
+        "Damus dona.",
+        "Capimus arma.",
+        "Legimus libros."
+      ],
+      "correctAnswer": "Damus dona."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "istennő", "target": "dea" },
+        { "known": "Jupiter", "target": "Iuppiter" },
+        { "known": "Vénusz", "target": "Venus" },
+        { "known": "Mars", "target": "Mars" },
+        { "known": "Apolló", "target": "Apollo" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Látod a szobrot?",
+      "options": [
+        "Videsne statuam?",
+        "Audisne vocem?",
+        "Sentisne odorem?"
+      ],
+      "correctAnswer": "Videsne statuam?"
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A templom szép.",
+      "options": [
+        "Templum pulchrum est.",
+        "Urbs magna est.",
+        "Via longa est."
+      ],
+      "correctAnswer": "Templum pulchrum est."
+    }
+  }
+]

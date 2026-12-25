@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Mi a neved?",
+      "options": ["Quod nomen est tibi?", "Ubi habitas?", "Quid facis?"],
+      "correctAnswer": "Quod nomen est tibi?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Ki?", "target": "Quis?" },
+        { "known": "Mi?", "target": "Quid?" },
+        { "known": "Mikor?", "target": "Quando?" },
+        { "known": "Miért?", "target": "Cur?" },
+        { "known": "Hogyan?", "target": "Quomodo?" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hogy vagy?",
+      "options": ["Quomodo vales?", "Quod est hoc?", "Quis venit?"],
+      "correctAnswer": "Quomodo vales?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Jól", "target": "Bene" },
+        { "known": "Rosszul", "target": "Male" },
+        { "known": "Úgy-ahogy", "target": "Varius" },
+        { "known": "Nagyon", "target": "Valde" },
+        { "known": "Te?", "target": "Et tu?" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Segíthetek?",
+      "options": ["Possumne te adiuvare?", "Visne edere?", "Scisne viam?"],
+      "correctAnswer": "Possumne te adiuvare?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Kérlek", "target": "Quaeso" },
+        { "known": "Köszönöm", "target": "Gratias" },
+        { "known": "Igen", "target": "Ita" },
+        { "known": "Nem", "target": "Non" },
+        { "known": "Segítség!", "target": "Auxilium!" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a fórum?",
+      "options": ["Ubi est forum?", "Quo vadis?", "Unde venis?"],
+      "correctAnswer": "Ubi est forum?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Hol?", "target": "Ubi?" },
+        { "known": "Hová?", "target": "Quo?" },
+        { "known": "Honnan?", "target": "Unde?" },
+        { "known": "Merre?", "target": "Qua?" },
+        { "known": "Melyik?", "target": "Uter?" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Mennyi az idő?",
+      "options": ["Quota hora est?", "Quanti constat?", "Qualis dies est?"],
+      "correctAnswer": "Quota hora est?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Óra", "target": "Hora" },
+        { "known": "Idő", "target": "Tempus" },
+        { "known": "Nap", "target": "Dies" },
+        { "known": "Éjszaka", "target": "Nox" },
+        { "known": "Most", "target": "Nunc" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Honnan jössz?",
+      "options": ["Unde venis?", "Quo is?", "Ubi es?"],
+      "correctAnswer": "Unde venis?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Észak", "target": "Septentrio" },
+        { "known": "Dél", "target": "Meridies" },
+        { "known": "Kelet", "target": "Oriens" },
+        { "known": "Nyugat", "target": "Occidens" },
+        { "known": "Város", "target": "Urbs" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Mit csinálsz?",
+      "options": ["Quid facis?", "Quid legis?", "Quid scribis?"],
+      "correctAnswer": "Quid facis?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Dolgozom", "target": "Laboro" },
+        { "known": "Tanulok", "target": "Disco" },
+        { "known": "Olvasok", "target": "Lego" },
+        { "known": "Írok", "target": "Scribo" },
+        { "known": "Pihenek", "target": "Quiesco" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Érted?",
+      "options": ["Intellegisne?", "Audisne?", "Videsne?"],
+      "correctAnswer": "Intellegisne?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Tudom", "target": "Scio" },
+        { "known": "Nem tudom", "target": "Nescio" },
+        { "known": "Értem", "target": "Intellego" },
+        { "known": "Hiszem", "target": "Credo" },
+        { "known": "Gondolom", "target": "Puto" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Beszélsz latinul?",
+      "options": ["Loquerisne Latine?", "Studisne Romae?", "Amasne linguam?"],
+      "correctAnswer": "Loquerisne Latine?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Beszél", "target": "Loquitur" },
+        { "known": "Nyelv", "target": "Lingua" },
+        { "known": "Szó", "target": "Verbum" },
+        { "known": "Hang", "target": "Vox" },
+        { "known": "Néma", "target": "Mutus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Mennyibe kerül?",
+      "options": ["Quanti constat?", "Qualis est?", "Ubi emitur?"],
+      "correctAnswer": "Quanti constat?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Vásárol", "target": "Emit" },
+        { "known": "Elad", "target": "Vendit" },
+        { "known": "Pénz", "target": "Pecunia" },
+        { "known": "Arany", "target": "Aurum" },
+        { "known": "Drága", "target": "Carus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szereted a várost?",
+      "options": ["Amasne urbem?", "Videsne templum?", "Visitasne forum?"],
+      "correctAnswer": "Amasne urbem?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Szeret", "target": "Amat" },
+        { "known": "Gyűlöl", "target": "Odit" },
+        { "known": "Keres", "target": "Quaerit" },
+        { "known": "Talál", "target": "Invenit" },
+        { "known": "Akar", "target": "Vult" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol laksz?",
+      "options": ["Ubi habitas?", "Quis es?", "Cur hic es?"],
+      "correctAnswer": "Ubi habitas?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Ház", "target": "Domus" },
+        { "known": "Falu", "target": "Vicus" },
+        { "known": "Lakik", "target": "Habitat" },
+        { "known": "Messze", "target": "Procul" },
+        { "known": "Közel", "target": "Prope" }
+      ]
+    }
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A földműves a szántóföldön van.",
+      "options": ["Agricola in agro est.", "Senator in Curia est.", "Nauta in mari est."],
+      "correctAnswer": "Agricola in agro est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "földműves", "target": "agricola" },
+        { "known": "szántóföld", "target": "ager" },
+        { "known": "föld", "target": "terra" },
+        { "known": "eke", "target": "aratrum" },
+        { "known": "ökör", "target": "bos" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A nap süt a földeken.",
+      "options": ["Sol in agris lucet.", "Luna in caelo est.", "Aqua in flumine fluit."],
+      "correctAnswer": "Sol in agris lucet."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "nap", "target": "sol" },
+        { "known": "fény", "target": "lux" },
+        { "known": "meleg", "target": "calor" },
+        { "known": "ég", "target": "caelum" },
+        { "known": "felhő", "target": "nubes" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az ökrökkel szánt.",
+      "options": ["Cum bobus arat.", "Cum amicis ludit.", "Cum servis cenat."],
+      "correctAnswer": "Cum bobus arat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szánt", "target": "arat" },
+        { "known": "iga", "target": "iugum" },
+        { "known": "mag", "target": "semen" },
+        { "known": "gabona", "target": "frumentum" },
+        { "known": "termés", "target": "frugis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A földműves magokat szór a földbe.",
+      "options": ["Agricola semina in terram iacit.", "Puer pilam iacit.", "Miles gladium capit."],
+      "correctAnswer": "Agricola semina in terram iacit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "vet", "target": "seminat" },
+        { "known": "szánt", "target": "arat" },
+        { "known": "arat (betakarít)", "target": "metit" },
+        { "known": "dolgozik", "target": "laborat" },
+        { "known": "pihen", "target": "quiescit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A munka nehéz.",
+      "options": ["Labor durus est.", "Vita facilis est.", "Via longa est."],
+      "correctAnswer": "Labor durus est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "kemény", "target": "durus" },
+        { "known": "könnyű", "target": "facilis" },
+        { "known": "hosszú", "target": "longus" },
+        { "known": "rövid", "target": "brevis" },
+        { "known": "hasznos", "target": "utilis" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Délben vizet iszik.",
+      "options": ["Meridie aquam bibit.", "Mane vinum bibit.", "Nocte nihil bibit."],
+      "correctAnswer": "Meridie aquam bibit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "víz", "target": "aqua" },
+        { "known": "kenyér", "target": "panis" },
+        { "known": "bor", "target": "vinum" },
+        { "known": "ebéd", "target": "merenda" },
+        { "known": "asztal", "target": "mensa" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A fa alatt, az árnyékban ül.",
+      "options": ["Sub arbore in umbra sedet.", "In domo in sella sedet.", "In via in curru sedet."],
+      "correctAnswer": "Sub arbore in umbra sedet."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "fa", "target": "arbor" },
+        { "known": "levél", "target": "folium" },
+        { "known": "gyökér", "target": "radix" },
+        { "known": "gyümölcs", "target": "fructus" },
+        { "known": "árnyék", "target": "umbra" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az aratás nagy.",
+      "options": ["Messis magna est.", "Urbs parva est.", "Hortus pulcher est."],
+      "correctAnswer": "Messis magna est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "aratás", "target": "messis" },
+        { "known": "pajta", "target": "horreum" },
+        { "known": "zsák", "target": "saccus" },
+        { "known": "sarló", "target": "falx" },
+        { "known": "szerszám", "target": "instrumentum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A földműves szereti az állatokat.",
+      "options": ["Agricola animalia amat.", "Servus dominum timet.", "Magister pueros laudat."],
+      "correctAnswer": "Agricola animalia amat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "juh", "target": "ovis" },
+        { "known": "tehén", "target": "vacca" },
+        { "known": "disznó", "target": "porcus" },
+        { "known": "ló", "target": "equus" },
+        { "known": "kecske", "target": "capra" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Este hazatér.",
+      "options": ["Vesperi domum redit.", "Mane e domo exit.", "Nocte in lecto est."],
+      "correctAnswer": "Vesperi domum redit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "este", "target": "vesper" },
+        { "known": "éjszaka", "target": "nox" },
+        { "known": "otthon", "target": "domus" },
+        { "known": "család", "target": "familia" },
+        { "known": "feleség", "target": "uxor" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Kenyeret eszik és pihen.",
+      "options": ["Panem edit et quiescit.", "Vinum bibit et ridet.", "Librum legit et discit."],
+      "correctAnswer": "Panem edit et quiescit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "eszik", "target": "edit" },
+        { "known": "iszik", "target": "bibit" },
+        { "known": "beszél", "target": "loquitur" },
+        { "known": "alszik", "target": "dormit" },
+        { "known": "mosakszik", "target": "lavat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A földműves élete jó.",
+      "options": ["Vita agricolae bona est.", "Bellum malum est.", "Pugna periculosa est."],
+      "correctAnswer": "Vita agricolae bona est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "élet", "target": "vita" },
+        { "known": "természet", "target": "natura" },
+        { "known": "vidék", "target": "rus" },
+        { "known": "mező", "target": "campus" },
+        { "known": "béke", "target": "pax" }
+      ]
+    }
+  }
+]

@@ -8,23 +8,19 @@ interface LessonProgressProps {
 }
 
 const LessonProgress: React.FC<LessonProgressProps> = ({ current, total, mode }) => {
-  const progressPercentage = (current / total) * 100;
-
-  const title = mode === 'reviewing' 
-    ? `Hibás válaszok átnézése (${total} db)` 
-    : 'Lecke folyamatban';
+  const percentage = Math.min(100, (current / total) * 100);
 
   return (
-    <div className="w-full p-4 bg-slate-200 dark:bg-slate-800/50 rounded-xl shadow-inner mb-4">
-      <div className="flex justify-between items-center mb-1">
-        <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300">{title}</h3>
-        <span className="text-sm font-mono text-slate-500 dark:text-slate-400">{current} / {total}</span>
+    <div className="w-full max-w-2xl mx-auto mb-6">
+      <div className="flex justify-between text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+        <span>{mode === 'reviewing' ? 'Ismétlés' : 'Haladás'}</span>
+        <span>{current} / {total}</span>
       </div>
-      <div className="w-full bg-slate-300 dark:bg-slate-700 rounded-full h-2.5">
+      <div className="h-3 w-full bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
         <div 
-          className="bg-sky-500 h-2.5 rounded-full transition-all duration-300 ease-out" 
-          style={{ width: `${progressPercentage}%` }}
-        ></div>
+          className={`h-full transition-all duration-500 ease-out rounded-full ${mode === 'reviewing' ? 'bg-amber-500' : 'bg-indigo-500'}`}
+          style={{ width: `${percentage}%` }}
+        />
       </div>
     </div>
   );

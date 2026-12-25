@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A császár uralkodik.",
+      "options": [
+        "Imperator regnat.",
+        "Miles pugnat.",
+        "Nauta navigat."
+      ],
+      "correctAnswer": "Imperator regnat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "császár", "target": "imperator" },
+        { "known": "trón", "target": "thronus" },
+        { "known": "korona", "target": "corona" },
+        { "known": "palota", "target": "palatium" },
+        { "known": "bíbor", "target": "purpura" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a császár?",
+      "options": [
+        "Ubi est imperator?",
+        "Quis est caesar?",
+        "Quid est hoc?"
+      ],
+      "correctAnswer": "Ubi est imperator?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "uralkodik", "target": "regnat" },
+        { "known": "parancsol", "target": "iubet" },
+        { "known": "lát", "target": "videt" },
+        { "known": "hall", "target": "audit" },
+        { "known": "ül", "target": "sedet" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A császár a palotában van.",
+      "options": [
+        "Imperator in palatio est.",
+        "Sacerdos in templo est.",
+        "Miles in castris est."
+      ],
+      "correctAnswer": "Imperator in palatio est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "szenátus", "target": "senatus" },
+        { "known": "polgár", "target": "civis" },
+        { "known": "vezér", "target": "dux" },
+        { "known": "katona", "target": "miles" },
+        { "known": "nép", "target": "populus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Látod a koronát?",
+      "options": [
+        "Videsne coronam?",
+        "Audisne vocem?",
+        "Sentisne ventum?"
+      ],
+      "correctAnswer": "Videsne coronam?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "arany", "target": "aureus" },
+        { "known": "bíbor", "target": "purpureus" },
+        { "known": "nagy", "target": "magnus" },
+        { "known": "hatalmas", "target": "potens" },
+        { "known": "szent", "target": "sacer" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A császár parancsol.",
+      "options": [
+        "Imperator iubet.",
+        "Discipulus discit.",
+        "Agricola arat."
+      ],
+      "correctAnswer": "Imperator iubet."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "Róma", "target": "Roma" },
+        { "known": "város", "target": "urbs" },
+        { "known": "birodalom", "target": "imperium" },
+        { "known": "törvény", "target": "lex" },
+        { "known": "béke", "target": "pax" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az uralkodó a trónon ül.",
+      "options": [
+        "Imperator in throno sedet.",
+        "Puer in sella sedet.",
+        "Nauta in nave est."
+      ],
+      "correctAnswer": "Imperator in throno sedet."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Üdvöz légy, Cézár!",
+      "options": [
+        "Ave Caesar!",
+        "Salve magister!",
+        "Vale amice!"
+      ],
+      "correctAnswer": "Ave Caesar!"
+    }
+  }
+]

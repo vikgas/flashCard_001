@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a főtér?",
+      "options": [
+        "Ubi est forum?",
+        "Quid est forum?",
+        "Cur est forum?"
+      ],
+      "correctAnswer": "Ubi est forum?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "utca", "target": "via" },
+        { "known": "út", "target": "iter" },
+        { "known": "város", "target": "urbs" },
+        { "known": "falu", "target": "vicus" },
+        { "known": "tér", "target": "forum" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Egyenesen megyek.",
+      "options": [
+        "Recte eo.",
+        "Curro celeriter.",
+        "Dormio domi."
+      ],
+      "correctAnswer": "Recte eo."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ház", "target": "domus" },
+        { "known": "bolt", "target": "taberna" },
+        { "known": "kapu", "target": "porta" },
+        { "known": "fal", "target": "murus" },
+        { "known": "ablak", "target": "fenestra" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A híd a folyó felett van.",
+      "options": [
+        "Pons supra flumen est.",
+        "Navis in flumine est.",
+        "Puer sub arbore est."
+      ],
+      "correctAnswer": "Pons supra flumen est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "balra", "target": "sinistra" },
+        { "known": "jobbra", "target": "dextra" },
+        { "known": "közel", "target": "prope" },
+        { "known": "távol", "target": "procul" },
+        { "known": "itt", "target": "hic" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Látok egy embert az utcán.",
+      "options": [
+        "Video hominem in via.",
+        "Audio canem in horto.",
+        "Video navem in mari."
+      ],
+      "correctAnswer": "Video hominem in via."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "járda", "target": "semita" },
+        { "known": "kereszteződés", "target": "compitum" },
+        { "known": "lámpa", "target": "lucerna" },
+        { "known": "oszlop", "target": "columna" },
+        { "known": "szobor", "target": "statua" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Ez az épület nagyon magas.",
+      "options": [
+        "Hoc aedificium altissimum est.",
+        "Haec via longa est.",
+        "Hic murus parvus est."
+      ],
+      "correctAnswer": "Hoc aedificium altissimum est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "sétál", "target": "ambulat" },
+        { "known": "fut", "target": "currit" },
+        { "known": "megáll", "target": "consistit" },
+        { "known": "keres", "target": "quaerit" },
+        { "known": "talál", "target": "invenit" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hová vezet ez az út?",
+      "options": [
+        "Quo ducit haec via?",
+        "Unde venit hic puer?",
+        "Quid facit hic homo?"
+      ],
+      "correctAnswer": "Quo ducit haec via?"
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A piac tele van emberekkel.",
+      "options": [
+        "Forum plenum est hominibus.",
+        "Schola vacua est.",
+        "Domus plena est amicis."
+      ],
+      "correctAnswer": "Forum plenum est hominibus."
+    }
+  }
+]

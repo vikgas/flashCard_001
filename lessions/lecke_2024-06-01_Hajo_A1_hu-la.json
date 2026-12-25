@@ -1,0 +1,118 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A hajó a vízen úszik.",
+      "options": ["Navis in aqua natat.", "Nauta in via currit.", "Puer in horto ludit."],
+      "correctAnswer": "Navis in aqua natat."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "hajó", "target": "navis" },
+        { "known": "vitorla", "target": "velum" },
+        { "known": "evező", "target": "remus" },
+        { "known": "matróz", "target": "nauta" },
+        { "known": "kikötő", "target": "portus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A matróz látja a partot.",
+      "options": ["Nauta litus videt.", "Navis magna est.", "Aqua frigida est."],
+      "correctAnswer": "Nauta litus videt."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "tenger", "target": "mare" },
+        { "known": "szél", "target": "ventus" },
+        { "known": "hullám", "target": "unda" },
+        { "known": "horgony", "target": "ancora" },
+        { "known": "sziget", "target": "insula" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a kapitány?",
+      "options": ["Ubi est magister?", "Quis est nauta?", "Quid est hoc?"],
+      "correctAnswer": "Ubi est magister?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "evez", "target": "remigat" },
+        { "known": "kormányoz", "target": "gubernat" },
+        { "known": "jön", "target": "venit" },
+        { "known": "lát", "target": "videt" },
+        { "known": "kiabál", "target": "clamat" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A vitorla fehér.",
+      "options": ["Velum album est.", "Navis nigra est.", "Aqua caerulea est."],
+      "correctAnswer": "Velum album est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "nagy", "target": "magnus" },
+        { "known": "kicsi", "target": "parvus" },
+        { "known": "gyors", "target": "celer" },
+        { "known": "lassú", "target": "lentus" },
+        { "known": "mély", "target": "profundus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Jön a vihar.",
+      "options": ["Tempestas venit.", "Sol lucet.", "Nox adest."],
+      "correctAnswer": "Tempestas venit."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A hajó fából van.",
+      "options": ["Navis ligneus est.", "Navis ferreus est.", "Navis aureus est."],
+      "correctAnswer": "Navis ligneus est."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Szeretjük a tengert.",
+      "options": ["Mare amamus.", "Terram timemus.", "Viam odimus."],
+      "correctAnswer": "Mare amamus."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ég", "target": "caelum" },
+        { "known": "csillag", "target": "stella" },
+        { "known": "hal", "target": "piscis" },
+        { "known": "víz", "target": "aqua" },
+        { "known": "út", "target": "iter" }
+      ]
+    }
+  }
+]

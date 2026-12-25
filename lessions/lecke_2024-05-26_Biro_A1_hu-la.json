@@ -1,0 +1,146 @@
+[
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A bíró a bíróságon van.",
+      "options": [
+        "Iudex in curia est.",
+        "Nauta in mari est.",
+        "Agricola in agro est."
+      ],
+      "correctAnswer": "Iudex in curia est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "bíró", "target": "iudex" },
+        { "known": "törvény", "target": "lex" },
+        { "known": "igazság", "target": "iustitia" },
+        { "known": "bíróság", "target": "curia" },
+        { "known": "valóság", "target": "veritas" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A törvény szigorú.",
+      "options": [
+        "Lex dura est.",
+        "Lex bona est.",
+        "Lex nova est."
+      ],
+      "correctAnswer": "Lex dura est."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "büntet", "target": "punit" },
+        { "known": "meghallgat", "target": "audit" },
+        { "known": "mond", "target": "dicit" },
+        { "known": "ítél", "target": "iudicat" },
+        { "known": "lát", "target": "videt" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A tanú az igazat mondja.",
+      "options": [
+        "Testis veritatem dicit.",
+        "Puer carmen cantat.",
+        "Magister librum legit."
+      ],
+      "correctAnswer": "Testis veritatem dicit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "igazságos", "target": "iustus" },
+        { "known": "igazságtalan", "target": "iniustus" },
+        { "known": "szigorú", "target": "severus" },
+        { "known": "jó", "target": "bonus" },
+        { "known": "rossz", "target": "malus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Hol van a törvény?",
+      "options": [
+        "Ubi est lex?",
+        "Quid est iustitia?",
+        "Quis est iudex?"
+      ],
+      "correctAnswer": "Ubi est lex?"
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "bíró", "target": "iudex" },
+        { "known": "tanú", "target": "testis" },
+        { "known": "vádlott", "target": "reus" },
+        { "known": "polgár", "target": "civis" },
+        { "known": "barát", "target": "amicus" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A bíró meghallgatja a tanút.",
+      "options": [
+        "Iudex testem audit.",
+        "Canis lupum videt.",
+        "Rex militem iubet."
+      ],
+      "correctAnswer": "Iudex testem audit."
+    }
+  },
+  {
+    "type": "matching",
+    "data": {
+      "pairs": [
+        { "known": "ítélet", "target": "sententia" },
+        { "known": "büntetés", "target": "poena" },
+        { "known": "ülés", "target": "sedes" },
+        { "known": "könyv", "target": "liber" },
+        { "known": "kapu", "target": "ianua" }
+      ]
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "Az igazság szép.",
+      "options": [
+        "Iustitia pulchra est.",
+        "Bellum malum est.",
+        "Via longa est."
+      ],
+      "correctAnswer": "Iustitia pulchra est."
+    }
+  },
+  {
+    "type": "multipleChoice",
+    "data": {
+      "question": "A törvény bünteti a rosszakat.",
+      "options": [
+        "Lex malos punit.",
+        "Agricola agros arat.",
+        "Pueri in horto ludunt."
+      ],
+      "correctAnswer": "Lex malos punit."
+    }
+  }
+]
